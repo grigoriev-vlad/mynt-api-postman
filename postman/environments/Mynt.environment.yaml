@@ -27,7 +27,7 @@ values:
   - key: externalID
     value: 6FAD11D541037340AA8E627B7C2CAF6ABB15529E6B718DD49BF6A718BBDFC0AC
   - key: cardID
-    value: 0451000582063
+    value: '0451000582063'
   - key: lockKey
     value: ''
   - key: invitation
