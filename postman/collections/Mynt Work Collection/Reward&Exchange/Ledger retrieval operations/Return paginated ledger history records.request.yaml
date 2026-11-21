@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?ledgerIds=best-online&orderId=345345&startTimestamp=&endTimestamp=&operationType=CREDIT&transactionType=points&page=0&size=100"
+method: GET
+headers:
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
+queryParams:
+  ledgerIds: best-online
+  orderId: "345345"
+  startTimestamp: ""
+  endTimestamp: ""
+  operationType: CREDIT
+  transactionType: points
+  page: "0"
+  size: "100"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+examples: .resources/Return paginated ledger history records.resources/examples
+order: 2013

@@ -10,4 +10,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 7000
+order: 8000

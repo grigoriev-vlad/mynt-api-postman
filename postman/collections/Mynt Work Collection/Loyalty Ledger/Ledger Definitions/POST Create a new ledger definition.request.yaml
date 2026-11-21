@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \    \"ledgerId\": \"TEST_LD1028\",\r
+    \    \"ledgerId\": \"campaign-optout-offline\",\r
 
-    \    \"ledgerName\": \"TEST_LD1028\",\r
+    \    \"ledgerName\": \"campaign-optout-offline\",\r
 
     \    \"ledgerType\": \"VALUE\",\r
 
-    \    \"assetCode\": \"102820262\",\r
+    \    \"assetCode\": \"STAMP\",\r
 
     \    \"startTimestamp\": \"2026-01-01T00:00:01.335Z\",\r
 
@@ -29,7 +29,7 @@ body:
 
     \        \"dataRetentionPeriod\": \"P30D\",\r
 
-    \        \"deletionPolicy\": \"ZERO_BALANCE_ONLY\"\r
+    \        \"deletionPolicy\": \"ALL\"\r
 
     \    },\r
 

@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers/via-token/claim"
+method: POST
+headers:
+  accept: "*/*"
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "token": "85dda951-b6f0-476f-9b7f-1e70b011b819"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 4000

@@ -1,0 +1,18 @@
+$kind: http-request
+name: Search member
+url: "{{url-loyalty-profile}}/v1/members/search"
+method: POST
+headers:
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"cardNumber\": \"0451000000239\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 10571

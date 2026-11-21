@@ -5,3 +5,5 @@ cloudResources:
     ../postman/collections/Mynt Work Collection: 9953534-d34845aa-3e6b-4074-b9a8-347e8bd3e60d
   environments:
     ../postman/environments/Mynt.environment.yaml: 9953534-f7c750ef-e6e9-4881-8ee3-e04686453445
+  globals:
+    ../postman/globals/workspace.globals.yaml: 796d8b37-41ce-4ce7-800d-9a508f0d302a

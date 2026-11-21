@@ -1,10 +1,19 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/camp-summer-2026?customerReference={{memberID}}"
+url: "{{url-knox-service}}/v2/ledgers/campaignBP5-online?customerReference={{memberID}}"
 method: DELETE
 headers:
-  X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  idempotency-key: "{{$guid}}"
+  - key: X-Sub-Merchant-Id
+    value: "{{X-Sub-Merchant-Id}}"
+    disabled: false
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: true
+  - key: idempotency-key
+    value: "{{$guid}}"
+    disabled: false
+  - key: Accept
+    value: application/json
+    disabled: false
 queryParams:
   customerReference: "{{memberID}}"
 auth:

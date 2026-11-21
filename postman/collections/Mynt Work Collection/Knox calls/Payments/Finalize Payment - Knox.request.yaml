@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v6/payments/457645645/finalize"
+url: "{{url-knox-service}}/v6/payments/6aedcb0d1429db2ecadac579/finalize"
 method: POST
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"

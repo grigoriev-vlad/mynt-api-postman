@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/rewards/36"
+url: "{{url-reward-exchange}}/v1/rewards/10"
 method: PUT
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -93,7 +93,7 @@ body:
 
     \  \"ledgerId\": \"offers\",\r
 
-    \  \"offerId\": 10242026,\r
+    \  \"offerId\": 123,\r
 
     \  \"activations\": null,\r
 

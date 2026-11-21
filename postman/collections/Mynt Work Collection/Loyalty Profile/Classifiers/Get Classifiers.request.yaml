@@ -1,11 +1,11 @@
 $kind: http-request
-url: "{{url-loyalty-profile}}/v1/classifiers?page=0&size=20"
+url: "{{url-loyalty-profile}}/v1/classifiers?page=0&size=7000"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
 queryParams:
   page: "0"
-  size: "20"
+  size: "7000"
 auth:
   type: bearer
   credentials:

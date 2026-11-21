@@ -6,22 +6,24 @@ headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
   idempotency-key: "{{$guid}}"
   Content-Type: application/json
+  X-Client-Platform: web
 body:
   type: json
   content: |-
     {
       "customerReference": "{{memberID}}",
-      "externalReference": "3299942",
+      "externalReference": "order594a48d59026-4f29-ab4b-83c599a76327",
       "description": "AH Premium order 3299942",
-      "expiresAt": "2026-12-31T23:59:59Z",
+      "expiresAt": "2026-11-06T23:59:59Z",
       "transactions": [
         {
           "amount": {
-            "value": "25.00"
+            "value": "150",
+            "assetCode": "EUR"
           },
           "fundingSourceDetails": {
             "source": "LEDGER",
-            "ledgerId": "camp-2026-eur-wallet",
+            "ledgerId": "payment",
             "classification": "STORE_REDEMPTION"
           }
         }

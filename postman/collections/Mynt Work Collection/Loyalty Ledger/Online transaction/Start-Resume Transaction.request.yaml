@@ -12,11 +12,12 @@ body:
     {
       "memberId": "{{memberID}}",
       "orderId": "5456456",
+      "reservationID": "435",
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-07-31",
-        "startTransactionTimestamp": "2026-07-31T12:39:16.870Z"
+        "businessDate": "2026-11-06",
+        "startTransactionTimestamp": "2026-11-06T12:39:16.870Z"
       }
     }
 auth:

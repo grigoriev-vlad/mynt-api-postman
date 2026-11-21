@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/KitchenAid26"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/ACHIEVEMENT_REWARD"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

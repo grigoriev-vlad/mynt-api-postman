@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"LOYALTY_PROFILE\",\r
+    \  \"code\": \"classifier-outbound-false-alb\",\r
 
-    \  \"value\": \"P3\",\r
+    \  \"value\": \"classifier-outbound-false-alb\",\r
 
     \  \"startDate\": \"2026-01-01\",\r
 
-    \  \"endDate\": \"2026-08-01\"\r
+    \  \"endDate\": \"2026-12-01\"\r
 
     }"
 auth:

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/ledgers/ledger-backoffice-error-200/redemption"
+url: "{{url-reward-exchange}}/v1/ledgers/best-online/redemption"
 method: POST
 headers:
   - key: X-Tenant-Id
@@ -21,7 +21,7 @@ body:
 
     \  \"transactionType\": \"CUSTOMER_CARE_CORRECTION\",\r
 
-    \  \"offerId\": \"BE11763095\",\r
+    \  \"offerId\": \"10242026\",\r
 
     \  \"amount\": 3,\r
 

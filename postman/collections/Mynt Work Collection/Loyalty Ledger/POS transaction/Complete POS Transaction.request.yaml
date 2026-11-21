@@ -12,20 +12,20 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "33242",
-        "posId": "2324574384323",
-        "cashierId": "334544333442534",
-        "transactionId": "343534543",
+        "storeId": "3324322",
+        "posId": "232457432384323",
+        "cashierId": "33454423333442534",
+        "transactionId": "3435334543",
         "reservationId": "",
-        "orderId": "23345343",
-        "businessDate": "2026-10-09",
-        "startTransactionTimestamp": "2026-10-09T15:50:17.145Z"
+        "orderId": "233453433",
+        "businessDate": "2026-11-16",
+        "startTransactionTimestamp": "2026-11-16T15:50:17.145Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "5EURCOUPON",
-          "delta": 10
+          "code": "PAID_OFFERS",
+          "delta": 1000
         }  
       ]
 

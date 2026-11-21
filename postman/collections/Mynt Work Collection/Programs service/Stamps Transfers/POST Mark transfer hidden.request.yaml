@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers/hide"
+method: POST
+headers:
+  accept: "*/*"
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "transferIds": [
+        "4ab897c3-02cf-484e-87a2-262337f15e9d"
+      ]
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 5000

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/11"
+url: "{{url-programs}}/v1/stamps-campaigns/12"
 method: PUT
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -7,9 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"TESTDEMO2\",\r
+    \  \"code\": \"campaign-BP4\",\r
 
-    \  \"name\": \"TESTDEMO\",\r
+    \  \"name\": \"Stamps campaign for Business Process verification\",\r
 
     \r
 
@@ -19,9 +19,9 @@ body:
 
     \  \r
 
-    \  \"startTimestamp\": \"2026-09-01T00:00:00.000+03:00\",\r
+    \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-11-30T23:59:59.000+03:00\",  \r
+    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
 
     \  \r
 
@@ -31,37 +31,37 @@ body:
 
     \  \r
 
-    \  \"redeemStartTimestamp\": \"2026-10-16T00:00:00.000+03:00\",\r
+    \  \"redeemStartTimestamp\": \"2026-04-15T00:00:00.000+03:00\",\r
 
-    \  \"redeemEndTimestamp\": \"2026-11-30T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"digitalLedgerId\": \"campaign1-online\",\r
+    \  \"redeemEndTimestamp\": \"2026-05-30T23:59:59.000+03:00\",\r
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign1-offline\",\r
+    \  \"digitalLedgerId\": \"campaignBP4-online\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign1-temporal\",\r
+    \  \"nonDigitalLedgerId\": \"campaignBP2-offline\",\r
+
+    \  \r
+
+    \  \"temporalLedgerId\": \"campaignBP2-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"test\",\r
+    \  \"offersLedgerId\": \"CampaignBP4\",\r
 
     \  \r
 
-    \  \"offerPool\": \"campaign1\",\r
+    \  \"offerPool\": \"campaignBP2\",\r
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign1\",\r
+    \  \"participationClassifierCode\": \"campaign_BP2_classifier\",\r
 
     \  \r
 
-    \  \"initialRewardCode\": \"campaign1-freeStamps\",\r
+    \  \"initialRewardCode\": \"campaignBP2-freeStamps\",\r
 
     \  \r
 
@@ -84,4 +84,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 4000
+order: 5000

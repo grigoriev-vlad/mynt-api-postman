@@ -10,19 +10,24 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "123345",
+      "orderId": "54564256",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "1244443",
-        "businessDate": "2026-10-09",
-        "startTransactionTimestamp": "2026-10-09T13:07:47.386Z"
+        "storeId": "10",
+        "businessDate": "2026-11-06",
+        "startTransactionTimestamp": "2026-11-06T13:07:47.386Z"
       },
       "ledgerUpdates":
       [
         {
           "type": "VALUE",
-          "code": "5EURCOUPON",
+          "code": "TEST_LD1106",
           "delta": 150
+        },
+            {
+          "type": "VALUE",
+          "code": "TEST_LD1106",
+          "delta": -50
         }
       ]
     }

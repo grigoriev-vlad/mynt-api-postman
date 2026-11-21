@@ -30,21 +30,21 @@ scripts:
 
       \  'import com.aholddelhaize.mynt.core.data.source.TenantContext',\r
 
-      \  'import com.aholddelhaize.loyalty.promotions.jobs.rewardachievementcleanup.RewardAchievementCleanupCronTask',\r
+      \  'import com.aholddelhaize.loyalty.promotions.jobs.rewardachievement.RewardAchievementCronTask',\r
 
       \  '',\r
 
       \  'def tenantId = TenantContext.getTenantId()',\r
 
-      \  'def task = ctx.getBean(RewardAchievementCleanupCronTask.class)',\r
+      \  'def task = ctx.getBean(RewardAchievementCronTask.class)',\r
 
       \  '',\r
 
-      \  'task.cleanupRewardAchievements(tenantId)',\r
+      \  'task.processRewardAchievements(tenantId)',\r
 
       \  '',\r
 
-      \  'out.println(\"Reward-achievement cleanup workflow start requested.\")',\r
+      \  'out.println(\"Reward-achievement workflow start requested.\")',\r
 
       ].join('\\n');\r
 

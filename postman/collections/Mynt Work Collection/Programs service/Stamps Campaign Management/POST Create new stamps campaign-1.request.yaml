@@ -1,0 +1,88 @@
+$kind: http-request
+name: POST Create new stamps campaign
+url: "{{url-programs}}/v1/stamps-campaigns"
+method: POST
+headers:
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"code\": \"campaign-tech8\",\r
+
+    \  \"name\": \"campaign-tech2\",\r
+
+    \r
+
+    \  \"requiresAllocation\": true,\r
+
+    \  \"requiresOptIn\": true,\r
+
+    \  \r
+
+    \  \"startTimestamp\": \"2026-11-01T00:00:00.000+03:00\",\r
+
+    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
+
+    \  \r
+
+    \  \"earnStartTimestamp\": \"2026-11-01T00:00:00.000+03:00\",\r
+
+    \  \"earnEndTimestamp\": \"2026-11-15T23:59:59.000+03:00\",\r
+
+    \  \r
+
+    \  \"redeemStartTimestamp\": \"2026-11-10T00:00:00.000+03:00\",\r
+
+    \  \"redeemEndTimestamp\": \"2026-12-01T23:59:59.000+03:00\",\r
+
+    \  \r
+
+    \  \"digitalLedgerId\": \"campaign-demo3-online\",\r
+
+    \  \r
+
+    \  \"nonDigitalLedgerId\": \"campaign-demo3-offline\",\r
+
+    \  \r
+
+    \  \"temporalLedgerId\": \"campaign-demo3-temporal\",\r
+
+    \r
+
+    \  \"offersLedgerId\": \"campaign-demo3\",\r
+
+    \  \r
+
+    \  \"offerPool\": \"STAMPS\",\r
+
+    \  \r
+
+    \  \"participationClassifierCode\": \"campaign-demo3-classifier\",\r
+
+    \  \r
+
+    \  \r
+
+    \  \r
+
+    \  \"isPointsConversionEnabled\": true,\r
+
+    \  \"pointsConversionRatio\": 1,\r
+
+    \  \r
+
+    \  \"isFreeStampsEnabled\": false,\r
+
+    \  \"freeStampsAmount\": null,\r
+
+    \  \r
+
+    \  \"isStampsTransferEnabled\": true\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 3323

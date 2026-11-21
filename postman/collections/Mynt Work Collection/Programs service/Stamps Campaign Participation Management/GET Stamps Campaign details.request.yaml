@@ -1,8 +1,13 @@
 $kind: http-request
-url: "{{url-programs}}/v1/members/{{memberID}}/stamps-campaigns/TEST_updated_campaign"
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}"
 method: GET
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 auth:
   type: bearer
   credentials:

@@ -1,0 +1,54 @@
+$kind: http-request
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/offers"
+method: POST
+headers:
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
+body:
+  type: json
+  content: "{\r
+
+    \  \"channel\": \"WEB\",\r
+
+    \  \"transactionType\": \"STAMPS_OFFER_ACTIVATION\",\r
+
+    \  \"exchangeType\": \"ACTIVATION\",\r
+
+    \  \"offerId\": \"11172026\",\r
+
+    \  \"offerAmount\": 1,\r
+
+    \  \"stampsAmount\": 100,\r
+
+    \  \"effectiveAt\": \"2027-11-16T15:21:08.181Z\",\r
+
+    \  \"expiresAt\": \"2028-11-25T15:21:08.181Z\",\r
+
+    \  \"description\": [\r
+
+    \    {\r
+
+    \      \"language\": \"en\",\r
+
+    \      \"text\": \"10 stamps earned\"\r
+
+    \    }\r
+
+    \  ],\r
+
+    \  \"metadata\": {\r
+
+    \    \"additionalProp1\": {}\r
+
+    \  }\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 8000

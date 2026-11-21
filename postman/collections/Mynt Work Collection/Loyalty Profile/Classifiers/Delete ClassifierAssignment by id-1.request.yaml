@@ -1,0 +1,11 @@
+$kind: http-request
+name: Delete ClassifierAssignment by id
+url: "{{url-loyalty-profile}}/v1/members/current/classifiers/6107"
+method: DELETE
+headers:
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 5282

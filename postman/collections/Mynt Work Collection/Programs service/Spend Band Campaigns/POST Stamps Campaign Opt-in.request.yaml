@@ -1,20 +1,19 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/rewards"
+url: "{{url-programs}}/v1/members/{{memberID}}/spendband-campaigns/{{CampaignID}}/opt-in"
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
 body:
   type: json
   content: "{\r
 
-    \  \"code\": \"DEMO_REWARD1\",\r
+    \  \"channel\": \"CALL_CENTER\",\r
 
-    \  \"executionMode\": \"SYNC\"\r
+    \  \"startDate\": \"2026-11-15\"\r
 
     }"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 3000
+order: 2000

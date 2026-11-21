@@ -1,0 +1,69 @@
+$kind: http-request
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/campaign-optout/free-offers"
+method: POST
+headers:
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
+body:
+  type: json
+  content: "{\r
+
+    \  \"channel\": \"WEB\",\r
+
+    \  \"transactionType\": \"PERSONAL_OFFER_ACTIVATION\",\r
+
+    \  \"offers\": [\r
+
+    \    {\r
+
+    \      \"offerId\": \"10262026\",\r
+
+    \      \"offerAmount\": 10,\r
+
+    \      \"effectiveAt\": \"2026-11-19T00:00:00.000+03:00\",\r
+
+    \      \"expiresAt\": \"2026-11-23T00:00:00.000+03:00\"\r
+
+    \    }\r
+
+    \    ],\r
+
+    \"description\": [\r
+
+    {\r
+
+    \      \"language\": \"cz\",\r
+
+    \      \"text\": \"Description cz\"\r
+
+    \    },\r
+
+    \           {\r
+
+    \           \"language\": \"en\",\r
+
+    \      \"text\": \"Description en\"\r
+
+    \          }  \r
+
+    ],\r
+
+    \  \"metadata\": {\r
+
+    \    \"additionalProp1\": {\"test\":\"value\"},\r
+
+    \    \"orderId\": \"564564645\"\r
+
+    \r
+
+    \  }\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 1000

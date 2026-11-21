@@ -1,5 +1,6 @@
 $kind: http-request
-url: "{{url-loyalty-profile}}/v1/members/by-external-id/DPL/{{externalID}}?additionalAttributes=effectiveClassifiers,attributes,cards"
+url: "{{url-loyalty-profile}}/v1/members/by-external-id/DPL/{{externalID}}?addi\
+  tionalAttributes=effectiveClassifiers,attributes,cards"
 method: GET
 headers:
   tenantId: "{{X-Tenant-Id}}"

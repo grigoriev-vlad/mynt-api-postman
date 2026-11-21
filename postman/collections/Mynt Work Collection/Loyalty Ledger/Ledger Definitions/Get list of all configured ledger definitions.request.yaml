@@ -1,12 +1,17 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions?ledgerType=&page=0&size=50"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions?ledgerType=OFFER&page=0&size=100"
 method: GET
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 queryParams:
-  ledgerType: ""
+  ledgerType: OFFER
   page: "0"
-  size: "50"
+  size: "100"
 auth:
   type: bearer
   credentials:

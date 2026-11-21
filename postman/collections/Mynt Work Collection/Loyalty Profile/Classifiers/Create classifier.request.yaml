@@ -7,17 +7,19 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"classifier_code\",\r
+    \  \"code\": \"classifier-outbound-optional-alb\",\r
 
-    \  \"name\": \"Classifier test name\",\r
+    \  \"name\": \"classifier-outbound-optional-alb\",\r
 
     \  \"assignmentType\": \"MEMBER\",\r
 
+    \  \"isOutboundEventEnabled\": false,\r
+
     \  \"defaultValue\": {\r
 
-    \          \"code\": \"test\",\r
+    \          \"code\": \"classifier-outbound-false-alb\",\r
 
-    \      \"name\": \"Test name\",\r
+    \      \"name\": \"classifier-outbound-false-alb\",\r
 
     \      \"priority\": 1\r
 
@@ -27,15 +29,15 @@ body:
 
     \    {\r
 
-    \      \"code\": \"test\",\r
+    \      \"code\": \"classifier-outbound-false-alb\",\r
 
-    \      \"name\": \"Test name\",\r
+    \      \"name\": \"classifier-outbound-false-alb\",\r
 
     \      \"priority\": 1\r
 
     \    }\r
 
-    \  ]\r
+    \      ]\r
 
     }"
 auth:

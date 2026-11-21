@@ -1,10 +1,11 @@
 $kind: http-request
-url: "{{url-loyalty-profile}}/v1/members/current/classifiers/525"
-method: DELETE
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers"
+method: GET
 headers:
+  accept: "*/*"
   X-Tenant-Id: "{{X-Tenant-Id}}"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 5000
+order: 1000

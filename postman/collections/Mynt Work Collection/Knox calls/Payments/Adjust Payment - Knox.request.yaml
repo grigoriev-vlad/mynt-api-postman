@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v6/payments/457645645/adjust"
+url: "{{url-knox-service}}/v6/payments/6aedcb0d1429db2ecadac579/adjust"
 method: POST
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
@@ -15,11 +15,12 @@ body:
       "transactions": [
         {
           "amount": {
-            "value": "30.00"
+            "value": "30.00",
+            "assetCode": "EUR"
           },
           "fundingSourceDetails": {
             "source": "LEDGER",
-            "ledgerId": "camp-2026-eur-wallet",
+            "ledgerId": "payment",
             "classification": "STORE_REDEMPTION"
           }
         }

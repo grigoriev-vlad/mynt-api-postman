@@ -3,11 +3,12 @@ url: "{{url-reward-exchange}}/v1/members/current/rewards"
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
 body:
   type: json
   content: "{\r
 
-    \  \"code\": \"VALUE_REWARD\",\r
+    \  \"code\": \"ACHIEVEMENT_REWARD\",\r
 
     \  \"executionMode\": \"SYNC\"\r
 

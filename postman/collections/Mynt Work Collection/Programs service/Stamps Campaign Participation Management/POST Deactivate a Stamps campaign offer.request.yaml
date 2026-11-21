@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/offers"
+method: POST
+headers:
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
+body:
+  type: json
+  content: "{\r
+
+    \  \"channel\": \"WEB\",\r
+
+    \  \"transactionType\": \"STAMPS_OFFER_DEACTIVATION\",\r
+
+    \  \"exchangeType\": \"DEACTIVATION\",\r
+
+    \  \"offerId\": \"11172026\",\r
+
+    \  \"offerAmount\": 1,\r
+
+    \  \"stampsAmount\": 100\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 7807

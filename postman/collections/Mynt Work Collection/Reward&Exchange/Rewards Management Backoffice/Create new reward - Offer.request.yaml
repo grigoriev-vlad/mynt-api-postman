@@ -7,9 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"OfferActivationreward2\",\r
+    \  \"code\": \"best-offer\",\r
 
-    \  \"name\": \"Offer Activation Reward\",\r
+    \  \"name\": \"best-offer\",\r
 
     \  \"rewardType\": \"OFFER\",\r
 
@@ -17,13 +17,13 @@ body:
 
     \  \"enabled\": true,\r
 
-    \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
+    \  \"startTimestamp\": \"2021-01-01T00:00:00.000+03:00\",\r
 
     \  \"endTimestamp\": \"2026-12-31T00:00:00.000+03:00\",\r
 
     \  \"description\": [\r
 
-    \    {\r
+    \    /*{\r
 
     \      \"language\": \"en\",\r
 
@@ -45,7 +45,7 @@ body:
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
-    \    }\r
+    \    }*/\r
 
     \  ],\r
 
@@ -55,7 +55,7 @@ body:
 
     \  \"achievementMessageTemplate\": [\r
 
-    \    {\r
+    \    /*{\r
 
     \      \"language\": \"en\",\r
 
@@ -77,7 +77,7 @@ body:
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
-    \    }\r
+    \    }*/\r
 
     \  ],\r
 
@@ -91,13 +91,13 @@ body:
 
     \  \"achievementTtl\": 2,\r
 
-    \  \"ledgerId\": \"offers\",\r
+    \  \"ledgerId\": \"best-offer\",\r
 
-    \  \"offerId\": null,\r
+    \  \"offerId\": 10092026,\r
 
     \  \"activations\": 1,\r
 
-    \  \"activationExpirationPeriod\": \"365\"  \r
+    \  \"activationExpirationPeriod\": \"P25D\"  \r
 
     }"
 auth:

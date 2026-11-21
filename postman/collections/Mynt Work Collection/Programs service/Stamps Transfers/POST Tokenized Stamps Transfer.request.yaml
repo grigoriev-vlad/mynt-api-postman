@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers/via-token"
+method: POST
+headers:
+  accept: "*/*"
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "amountToTransfer": 146
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 3000

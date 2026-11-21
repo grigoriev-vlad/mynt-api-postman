@@ -7,9 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"TEST_updated_campaign\",\r
+    \  \"code\": \"campaign-dates\",\r
 
-    \  \"name\": \"Updated campaign\",\r
+    \  \"name\": \"Stamps campaign validating dates\",\r
 
     \r
 
@@ -19,9 +19,9 @@ body:
 
     \  \r
 
-    \  \"startTimestamp\": \"2026-09-01T00:00:00.000+03:00\",\r
+    \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-11-30T23:59:59.000+03:00\",  \r
+    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
 
     \  \r
 
@@ -31,9 +31,9 @@ body:
 
     \  \r
 
-    \  \"redeemStartTimestamp\": \"2026-10-16T00:00:00.000+03:00\",\r
+    \  \"redeemStartTimestamp\": \"2026-02-01T00:00:00.000+03:00\",\r
 
-    \  \"redeemEndTimestamp\": \"2026-11-30T23:59:59.000+03:00\",\r
+    \  \"redeemEndTimestamp\": \"2026-05-20T23:59:59.000+03:00\",\r
 
     \  \r
 
@@ -57,7 +57,7 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign1\",\r
+    \  \"participationClassifierCode\": \"campaign_m_classifier\",\r
 
     \  \r
 
@@ -84,4 +84,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 3000
+order: 4000

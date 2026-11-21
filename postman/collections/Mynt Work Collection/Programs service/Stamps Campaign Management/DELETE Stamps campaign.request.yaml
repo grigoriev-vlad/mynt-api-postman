@@ -3,4 +3,4 @@ url: "{{url-programs}}/v1/stamps-campaigns/11"
 method: DELETE
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
-order: 6000
+order: 7000

@@ -1,6 +1,16 @@
 $kind: http-request
-url: "{{url-programs}}/v1/members/{{memberID}}/stamps-campaigns/{{CampaignID}}/opt-in"
+url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/opt-in"
 method: POST
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: ""
+    value: ""
+    disabled: true
+    description: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
 order: 5000

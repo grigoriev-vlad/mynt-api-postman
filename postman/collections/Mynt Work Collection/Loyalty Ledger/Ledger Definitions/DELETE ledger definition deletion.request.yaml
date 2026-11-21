@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions/exchanges"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions/offers"
 method: DELETE
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

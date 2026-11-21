@@ -6,7 +6,7 @@ headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
   idempotency-key: 123e4567-e89b-12d3-a456-426614174000
 body:
-  type: text
+  type: json
   content: "{\r
 
     \    \"customerReference\": \"{{memberID}}\",\r
@@ -25,15 +25,15 @@ body:
 
     \        {\r
 
-    \            \"ledgerId\": \"REWARDS\",\r
+    \            \"ledgerId\": \"campaign-demo3\",\r
 
-    \            \"assetCode\": null,\r
+    \            \"assetCode\": \"STAMP\",\r
 
-    \            \"amount\": 10,\r
+    \            \"amount\": 15,\r
 
-    \            \"effectiveAt\": \"2026-10-09T00:05:00Z\",\r
+    \            \"effectiveAt\": \"2026-11-06T00:05:00Z\",\r
 
-    \            \"expiresAt\": \"2026-10-15T00:05:00Z\"\r
+    \            \"expiresAt\": \"2026-11-25T00:05:00Z\"\r
 
     \        }\r
 
@@ -44,4 +44,4 @@ auth:
   type: bearer
   credentials:
     token: "{{azure_token}}"
-order: 11000
+order: 3000

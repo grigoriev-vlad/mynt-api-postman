@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/ledgers/5EURCOUPON/earning"
+url: "{{url-reward-exchange}}/v1/ledgers/campaignBP2-online/earning"
 method: POST
 headers:
   - key: X-Tenant-Id
@@ -25,7 +25,7 @@ body:
 
     \  \"effectiveAt\": \"2026-10-09T02:00:00.000+03:00\",\r
 
-    \  \"expiresAt\": \"2026-12-31T00:00:00.000+03:00\",\r
+    \  \"expiresAt\": \"2026-11-10T00:00:00.000+03:00\",\r
 
     \    /*\"description\":    [\r
 

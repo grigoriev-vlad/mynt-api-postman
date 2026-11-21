@@ -1,5 +1,6 @@
 $kind: http-request
-url: "{{url-loyalty-profile}}/v1/members/current?additionalFields=effectiveClassifiers,attributes,cards"
+url: "{{url-loyalty-profile}}/v1/members/current?additionalFields=effectiveClas\
+  sifiers,attributes,cards"
 method: GET
 headers:
   X-tenant-Id: "{{X-Tenant-Id}}"
@@ -25,11 +26,13 @@ scripts:
 
       \r
 
-      \    // Values can sit at different nesting levels depending on endpoint, so search recursively.\r
+      \    // Values can sit at different nesting levels depending on endpoint,
+      so search recursively.\r
 
       \    function findValue(source, key) {\r
 
-      \        if (source === null || typeof source !== \"object\") return undefined;\r
+      \        if (source === null || typeof source !== \"object\") return
+      undefined;\r
 
       \        if (Array.isArray(source)) {\r
 
@@ -45,7 +48,8 @@ scripts:
 
       \        }\r
 
-      \        if (Object.prototype.hasOwnProperty.call(source, key) && source[key] !== null) {\r
+      \        if (Object.prototype.hasOwnProperty.call(source, key) &&
+      source[key] !== null) {\r
 
       \            return source[key];\r
 
@@ -103,7 +107,8 @@ scripts:
 
       \    pm.test(\"Environment variables saved\", function () {\r
 
-      \        pm.expect(pm.environment.get(\"memberID\")).to.not.be.undefined;\r
+      \        pm.expect(pm.environment.get(\"memberID\")).to.not.be.undefined;\
+      \r
 
       \    });\r
 
