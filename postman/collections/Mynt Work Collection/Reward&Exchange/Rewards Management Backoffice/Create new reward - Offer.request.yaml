@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"best-offer\",\r
+    \  \"code\": \"rewardwithofferassring_cz\",\r
 
-    \  \"name\": \"best-offer\",\r
+    \  \"name\": \"rewardwithofferassring_cz\",\r
 
     \  \"rewardType\": \"OFFER\",\r
 
-    \  \"triggerType\": \"AUTOMATIC\",\r
+    \  \"triggerType\": \"USER_ACTION\",\r
 
     \  \"enabled\": true,\r
 
@@ -23,9 +23,9 @@ body:
 
     \  \"description\": [\r
 
-    \    /*{\r
+    \    {\r
 
-    \      \"language\": \"en\",\r
+    \     \"language\": \"en\",\r
 
     \      \"text\": \"15 points for offer activation\"\r
 
@@ -33,7 +33,7 @@ body:
 
     \    {\r
 
-    \      \"language\": \"en\",\r
+    \      \"language\": \"gr\",\r
 
     \      \"text\": \"15 points pour l'activation de l'offre\"\r
 
@@ -41,11 +41,11 @@ body:
 
     \    {\r
 
-    \      \"language\": \"nl\",\r
+    \      \"language\": \"cz\",\r
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
-    \    }*/\r
+    \    }\r
 
     \  ],\r
 
@@ -55,7 +55,7 @@ body:
 
     \  \"achievementMessageTemplate\": [\r
 
-    \    /*{\r
+    \    {\r
 
     \      \"language\": \"en\",\r
 
@@ -65,7 +65,7 @@ body:
 
     \    {\r
 
-    \      \"language\": \"fr\",\r
+    \      \"language\": \"gr\",\r
 
     \      \"text\": \"15 points pour l'activation de l'offre\"\r
 
@@ -73,13 +73,13 @@ body:
 
     \    {\r
 
-    \      \"language\": \"gr\",\r
+    \      \"language\": \"cz\",\r
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
-    \    }*/\r
+    \    }\r
 
-    \  ],\r
+    \      ],\r
 
     \  \"requiresAssignment\": false,\r
 
@@ -93,7 +93,7 @@ body:
 
     \  \"ledgerId\": \"best-offer\",\r
 
-    \  \"offerId\": 10092026,\r
+    \  \"offerId\": \"stringofferidrandom-cz\",\r
 
     \  \"activations\": 1,\r
 

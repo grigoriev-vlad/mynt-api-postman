@@ -1,0 +1,57 @@
+$kind: http-request
+url: "{{url-loyalty-profile}}/v1/classifiers"
+method: POST
+headers:
+  X-Tenant-ID: "{{X-Tenant-Id}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"code\": \"DELETE-Household\",\r
+
+    \  \"name\": \"Delete Household classifier\",\r
+
+    \  \"assignmentType\": \"HOUSEHOLD\",\r
+
+    \  \"isOutboundEventEnabled\": true,\r
+
+    \  \"defaultValue\": {\r
+
+    \      \"code\": \"DELETED-H\",\r
+
+    \      \"name\": \"DELETED-H\",\r
+
+    \      \"priority\": 1\r
+
+    \    },\r
+
+    \  \"possibleValues\": [\r
+
+    \    {\r
+
+    \      \"code\": \"DELETED-H\",\r
+
+    \      \"name\": \"DELETED-H\",\r
+
+    \      \"priority\": 1\r
+
+    \    },\r
+
+    \        {\r
+
+    \      \"code\": \"DELETING-H\",\r
+
+    \      \"name\": \"DELETING-H\",\r
+
+    \      \"priority\": 2\r
+
+    \    }\r
+
+    \      ]\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+order: 4000

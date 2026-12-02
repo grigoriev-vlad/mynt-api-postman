@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/12"
+url: "{{url-programs}}/v1/stamps-campaigns/25"
 method: PUT
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-BP4\",\r
+    \  \"code\": \"campaign-balances\",\r
 
-    \  \"name\": \"Stamps campaign for Business Process verification\",\r
+    \  \"name\": \"Stamps campaign for Balances retrieval\",\r
 
     \r
 
-    \  \"requiresAllocation\": false,\r
+    \  \"requiresAllocation\": true,\r
 
     \  \"requiresOptIn\": true,\r
 

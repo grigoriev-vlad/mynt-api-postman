@@ -14,16 +14,17 @@ body:
       "customerReference": "{{memberID}}",
       "externalReference": "order594a48d59026-4f29-ab4b-83c599a76327",
       "description": "AH Premium order 3299942",
-      "expiresAt": "2026-11-06T23:59:59Z",
+      "expiresAt": "2026-11-30T23:59:59Z",
       "transactions": [
         {
           "amount": {
-            "value": "150",
-            "assetCode": "EUR"
+            "value": "100",
+            "assetCode": "POINT"
+                            
           },
           "fundingSourceDetails": {
-            "source": "LEDGER",
-            "ledgerId": "payment",
+            "source": "tgerterter",
+            "ledgerId": "points-asset",
             "classification": "STORE_REDEMPTION"
           }
         }

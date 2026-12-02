@@ -8,11 +8,27 @@ body:
   type: json
   content: "{\r
 
-    \  \"cardNumber\": \"0451000000239\"\r
+    \"searchByAttributes\": {\r
+
+    \    \"operation\": \"AND\",\r
+
+    \    \"attributes\": [\r
+
+    \      {\r
+
+    \        \"key\": \"MOBILE_PHONE_NUMBER\",\r
+
+    \        \"value\": \"3456345645645\"\r
+
+    \      }\r
+
+    \    ]\r
+
+    \  }\r
 
     }"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 10571
+order: 10000

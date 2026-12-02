@@ -10,10 +10,10 @@ body:
   type: json
   content: |-
     {
-      "ledgerId": "payment",
-      "ledgerName": "payment",
+      "ledgerId": "campaign-cleanup2-temporal",
+      "ledgerName": "campaign-cleanup2-temporal",
       "ledgerType": "VALUE",
-      "assetCode": "EUR",
+      "assetCode": "STAMP",
       "startDate": "2026-06-01T00:00:00Z",
       "endDate": "2026-12-31T23:59:59Z",
       "allocationPolicy": {
@@ -21,7 +21,7 @@ body:
       },
       "cleanupPolicy": {
         "dataRetentionPeriod": "P90D",
-        "deletionPolicy": "ZERO_BALANCE_ONLY"
+        "deletionPolicy": "ALL"
       },
       "reservationPolicy": {
         "maxReservationPeriod": "P14D",

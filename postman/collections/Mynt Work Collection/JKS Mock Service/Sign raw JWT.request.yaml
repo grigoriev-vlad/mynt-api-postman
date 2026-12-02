@@ -9,9 +9,15 @@ body:
 
     \    \"iss\": \"{{url-jwt}}/{{X-Tenant-Id}}\",\r
 
-    \    \"sub\": \"{{externalID}}\"\r
+    \    \"sub\": \"{{externalID}}\",\r
 
-    \  },\r
+    \    \"aud\": \"userid-api\",\r
+
+    \    \"exp\": {{timestamp_1h}},\r
+
+    \    \"iat\": {{$timestamp}}\r
+
+    \      },\r
 
     \  \"type\": \"access\"\r
 
@@ -29,5 +35,12 @@ scripts:
       var jsonData = pm.response.json();\r
 
       pm.environment.set(\"ciam_token\", jsonData.token);"
+    language: text/javascript
+  - type: beforeRequest
+    code: "// Current time + 1 hour in Unix epoch seconds\r
+
+      const nowPlus1Hour = Math.floor(Date.now() / 1000) + (60 * 60);\r
+
+      pm.environment.set(\"timestamp_1h\", nowPlus1Hour);"
     language: text/javascript
 order: 1000

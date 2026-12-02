@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://br-qa1.svc.albert.cz/site/restapi/stamps-campaign?id=cz-cs-campaign
+method: GET
+queryParams:
+  id: cz-cs-campaign
+order: 8000

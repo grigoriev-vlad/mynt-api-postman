@@ -10,8 +10,8 @@ body:
   content: |-
     {
       "transferIds": [
-        "4ab897c3-02cf-484e-87a2-262337f15e9d"
-      ]
+        "1"
+     ]
     }
 auth:
   type: bearer

@@ -1,10 +1,10 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns?status=&size=0&page=0"
+url: "{{url-programs}}/v1/stamps-campaigns?status=ACTIVE&size=0&page=0"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
 queryParams:
-  status: ""
+  status: ACTIVE
   size: "0"
   page: "0"
 auth:

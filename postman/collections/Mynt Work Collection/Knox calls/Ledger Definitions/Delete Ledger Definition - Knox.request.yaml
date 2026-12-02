@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/admin/ledger-definitions/camp-summer-2026"
+url: "{{url-knox-service}}/v2/admin/ledger-definitions/campaign-cleanup2-online"
 method: DELETE
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/rewards/10"
+url: "{{url-reward-exchange}}/v1/rewards/18"
 method: PUT
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -7,9 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"OfferActivationreward2Updated\",\r
+    \  \"code\": \"OfferIdasStringReward-cz\",\r
 
-    \  \"name\": \"Offer Activation Reward\",\r
+    \  \"name\": \"OfferIdasStringReward\",\r
 
     \  \"rewardType\": \"OFFER\",\r
 
@@ -33,7 +33,7 @@ body:
 
     \    {\r
 
-    \      \"language\": \"en\",\r
+    \      \"language\": \"fr\",\r
 
     \      \"text\": \"15 points pour l'activation de l'offre\"\r
 
@@ -41,7 +41,7 @@ body:
 
     \    {\r
 
-    \      \"language\": \"nl\",\r
+    \      \"language\": \"cz\",\r
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
@@ -73,7 +73,7 @@ body:
 
     \    {\r
 
-    \      \"language\": \"gr\",\r
+    \      \"language\": \"cz\",\r
 
     \      \"text\": \"15 punten voor het activeren van de aanbieding\"\r
 
@@ -93,11 +93,11 @@ body:
 
     \  \"ledgerId\": \"offers\",\r
 
-    \  \"offerId\": 123,\r
+    \  \"offerId\": \"testofferrandomstring-cz\",\r
 
     \  \"activations\": null,\r
 
-    \  \"activationExpirationPeriod\": \"365\"  \r
+    \  \"activationExpirationPeriod\": \"P365D\"  \r
 
     }"
 auth:

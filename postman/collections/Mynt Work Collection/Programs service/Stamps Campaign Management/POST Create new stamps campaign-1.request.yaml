@@ -8,9 +8,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-tech8\",\r
+    \  \"code\": \"campaign-demo12022026\",\r
 
-    \  \"name\": \"campaign-tech2\",\r
+    \  \"name\": \"campaign-demo12022026\",\r
 
     \r
 
@@ -20,37 +20,37 @@ body:
 
     \  \r
 
-    \  \"startTimestamp\": \"2026-11-01T00:00:00.000+03:00\",\r
+    \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
     \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
 
     \  \r
 
-    \  \"earnStartTimestamp\": \"2026-11-01T00:00:00.000+03:00\",\r
+    \  \"earnStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"earnEndTimestamp\": \"2026-11-15T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"redeemStartTimestamp\": \"2026-11-10T00:00:00.000+03:00\",\r
-
-    \  \"redeemEndTimestamp\": \"2026-12-01T23:59:59.000+03:00\",\r
+    \  \"earnEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
 
     \  \r
 
-    \  \"digitalLedgerId\": \"campaign-demo3-online\",\r
+    \  \"redeemStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
+
+    \  \"redeemEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign-demo3-offline\",\r
+    \  \"digitalLedgerId\": \"campaign-demo12022026-online\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign-demo3-temporal\",\r
+    \  \"nonDigitalLedgerId\": \"campaign-demo12022026-offline\",\r
+
+    \  \r
+
+    \  \"temporalLedgerId\": \"campaign-demo12022026-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"campaign-demo3\",\r
+    \  \"offersLedgerId\": \"campaign-demo12022026\",\r
 
     \  \r
 
@@ -58,11 +58,13 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign-demo3-classifier\",\r
+    \  \"participationClassifierCode\": \"campaign-demo12022026-classifier\",\r
 
-    \  \r
+    \r
 
-    \  \r
+    \  \"freeStampsRewardCode\": \"campaign-demo12022026-freeStamps\",\r
+
+    \r
 
     \  \r
 
@@ -72,9 +74,9 @@ body:
 
     \  \r
 
-    \  \"isFreeStampsEnabled\": false,\r
+    \  \"isFreeStampsEnabled\": true,\r
 
-    \  \"freeStampsAmount\": null,\r
+    \  \"freeStampsAmount\": 100,\r
 
     \  \r
 

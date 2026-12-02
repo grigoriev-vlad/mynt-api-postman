@@ -12,23 +12,26 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "3324322",
-        "posId": "232457432384323",
-        "cashierId": "33454423333442534",
-        "transactionId": "3435334543",
-        "reservationId": "",
-        "orderId": "233453433",
-        "businessDate": "2026-11-16",
-        "startTransactionTimestamp": "2026-11-16T15:50:17.145Z"
+        "storeId": "123343333439",
+        "posId": "456",
+        "cashierId": "789",
+        "transactionId": "0331332",
+        "orderId": "3450",
+            "businessDate": "2026-12-02",
+        "startTransactionTimestamp": "2026-12-10T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "PAID_OFFERS",
-          "delta": 1000
-        }  
+          "code": "campaign-balances-online",
+          "delta": 170
+        },
+        {
+          "type": "OFFER",
+          "code": "campaign-balances",
+          "delta": 200
+        }
       ]
-
     }
 auth:
   type: bearer

@@ -25,15 +25,15 @@ body:
 
     \        {\r
 
-    \            \"ledgerId\": \"campaign-demo3\",\r
+    \            \"ledgerId\": \"campaign-balances-online\",\r
 
     \            \"assetCode\": \"STAMP\",\r
 
-    \            \"amount\": 15,\r
+    \            \"amount\": 25,\r
 
-    \            \"effectiveAt\": \"2026-11-06T00:05:00Z\",\r
+    \            \"effectiveAt\": \"2026-12-02T00:05:00Z\",\r
 
-    \            \"expiresAt\": \"2026-11-25T00:05:00Z\"\r
+    \            \"expiresAt\": \"2026-12-30T00:05:00Z\"\r
 
     \        }\r
 

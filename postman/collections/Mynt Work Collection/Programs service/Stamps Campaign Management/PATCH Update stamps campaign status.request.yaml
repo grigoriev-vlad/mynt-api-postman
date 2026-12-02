@@ -1,15 +1,11 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/58/status"
+url: "{{url-programs}}/v1/stamps-campaigns/67/status"
 method: PATCH
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
 body:
   type: json
-  content: "{\r
-
-    \  \"status\": \"PREPARATION\"\r
-
-    }"
+  content: "{\r\n  \"status\": \"CLEANUP\"\r\n}"
 auth:
   type: bearer
   credentials:

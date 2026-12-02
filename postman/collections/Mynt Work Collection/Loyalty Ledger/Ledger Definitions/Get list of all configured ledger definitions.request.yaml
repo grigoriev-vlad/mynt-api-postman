@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions?ledgerType=OFFER&page=0&size=100"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions?ledgerType=VALUE&page=0&size=500"
 method: GET
 headers:
   - key: X-Tenant-Id
@@ -9,9 +9,9 @@ headers:
     value: "true"
     disabled: true
 queryParams:
-  ledgerType: OFFER
+  ledgerType: VALUE
   page: "0"
-  size: "100"
+  size: "500"
 auth:
   type: bearer
   credentials:

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/campaignBP5-online?customerReference={{memberID}}"
+url: "{{url-knox-service}}/v2/ledgers/campaign-cleanup2-online?customerReference={{memberID}}"
 method: DELETE
 headers:
   - key: X-Sub-Merchant-Id

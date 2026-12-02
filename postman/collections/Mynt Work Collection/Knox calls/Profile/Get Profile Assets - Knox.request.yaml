@@ -2,8 +2,12 @@ $kind: http-request
 url: "{{url-knox-service}}/v6/profiles/assets?customerReference={{memberID}}"
 method: GET
 headers:
-  X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
-  X-Tenant-Id: "{{X-Tenant-Id}}"
+  - key: X-Sub-Merchant-Id
+    value: "{{X-Sub-Merchant-Id}}"
+    disabled: false
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: true
 queryParams:
   customerReference: "{{memberID}}"
 auth:

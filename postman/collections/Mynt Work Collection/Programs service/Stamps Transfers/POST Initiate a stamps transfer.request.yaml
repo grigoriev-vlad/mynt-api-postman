@@ -1,15 +1,16 @@
 $kind: http-request
-url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers/direct"
+url: "{{url-programs}}/v1/members/111382/stamps-campaigns/{{CampaignID}}/transfers/direct"
 method: POST
 headers:
   accept: "*/*"
   X-Tenant-Id: "{{X-Tenant-Id}}"
   Content-Type: application/json
+  X-Use-Mock: "true"
 body:
   type: json
   content: |-
     {
-      "receiverMemberId": "12345",
+      "receiverMemberId": "111292",
       "amountToTransfer": 30
     }
 auth:

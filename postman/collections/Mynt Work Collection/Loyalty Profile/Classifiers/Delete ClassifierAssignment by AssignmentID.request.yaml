@@ -1,6 +1,5 @@
 $kind: http-request
-name: Delete ClassifierAssignment by id
-url: "{{url-loyalty-profile}}/v1/members/current/classifiers/6107"
+url: "{{url-loyalty-profile}}/v1/members/current/classifier-assignments/113760"
 method: DELETE
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -8,4 +7,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 5282
+order: 4000
