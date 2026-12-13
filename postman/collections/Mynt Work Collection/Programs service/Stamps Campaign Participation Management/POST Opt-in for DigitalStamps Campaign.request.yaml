@@ -2,13 +2,8 @@ $kind: http-request
 url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/opt-in"
 method: POST
 headers:
-  - key: X-Tenant-Id
-    value: "{{X-Tenant-Id}}"
-    disabled: false
-  - key: ""
-    value: ""
-    disabled: true
-    description: ""
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
 auth:
   type: bearer
   credentials:

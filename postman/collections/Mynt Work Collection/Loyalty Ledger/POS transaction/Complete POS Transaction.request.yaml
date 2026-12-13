@@ -2,9 +2,18 @@ $kind: http-request
 url: "{{url-ledger-proxy}}/v1/pos/transactions/complete"
 method: POST
 headers:
-  accept: "*/*"
-  Content-Type: application/json
-  X-Tenant-Id: "{{X-Tenant-Id}}"
+  - key: accept
+    value: "*/*"
+    disabled: false
+  - key: Content-Type
+    value: application/json
+    disabled: false
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: |-
@@ -12,24 +21,25 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "123343333439",
+        "storeId": "314437",
         "posId": "456",
         "cashierId": "789",
-        "transactionId": "0331332",
-        "orderId": "3450",
-            "businessDate": "2026-12-02",
-        "startTransactionTimestamp": "2026-12-10T15:15:44.231Z"
+        "transactionId": "019",
+        "reservationId": "3456",
+        "orderId": "350",
+        "businessDate": "2026-12-13",
+        "startTransactionTimestamp": "2026-12-13T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "campaign-balances-online",
-          "delta": 170
+          "code": "test-ledger",
+          "delta": -50
         },
         {
-          "type": "OFFER",
-          "code": "campaign-balances",
-          "delta": 200
+          "type": "VALUE",
+          "code": "test-ledger",
+          "delta": 500
         }
       ]
     }

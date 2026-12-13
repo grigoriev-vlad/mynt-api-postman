@@ -16,8 +16,8 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "125",
-      "reservationId": "101",
+      "orderId": "54564564",
+      "reservationId": "6b1eb4d0f25a87fc7c33a740",
       "lockKey": "{{lockKey}}"
     }
 auth:

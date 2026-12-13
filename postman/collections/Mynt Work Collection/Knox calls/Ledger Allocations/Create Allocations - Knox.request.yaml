@@ -4,7 +4,7 @@ method: POST
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
   X-Tenant-Id: "{{X-Tenant-Id}}"
-  idempotency-key: 123e4567-e89b-12d3-a456-426614174000
+  idempotency-key: 123e4567-e89b-12d3-a456-426614174003
 body:
   type: json
   content: "{\r
@@ -25,13 +25,13 @@ body:
 
     \        {\r
 
-    \            \"ledgerId\": \"campaign-balances-online\",\r
+    \            \"ledgerId\": \"test-ledger\",\r
 
-    \            \"assetCode\": \"STAMP\",\r
+    \            \"assetCode\": \"RSD\",\r
 
-    \            \"amount\": 25,\r
+    \            \"amount\": 150,\r
 
-    \            \"effectiveAt\": \"2026-12-02T00:05:00Z\",\r
+    \            \"effectiveAt\": \"2026-12-11T00:05:00Z\",\r
 
     \            \"expiresAt\": \"2026-12-30T00:05:00Z\"\r
 

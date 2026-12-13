@@ -2,32 +2,41 @@ $kind: http-request
 url: "{{url-ledger-proxy}}/v1/online/transactions/complete"
 method: POST
 headers:
-  accept: "*/*"
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  Content-Type: application/json
+  - key: accept
+    value: "*/*"
+    disabled: false
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: Content-Type
+    value: application/json
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "54564256",
+      "orderId": "5645112",
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-11-06",
-        "startTransactionTimestamp": "2026-11-06T13:07:47.386Z"
+        "businessDate": "2026-12-13",
+        "startTransactionTimestamp": "2026-12-13T13:07:47.386Z"
       },
       "ledgerUpdates":
       [
         {
           "type": "VALUE",
-          "code": "TEST_LD1106",
-          "delta": 150
+          "code": "test-ledger",
+          "delta": -500
         },
-            {
-          "type": "VALUE",
-          "code": "TEST_LD1106",
-          "delta": -50
+        {
+          "type": "OFFER",
+          "code": "10262026",
+          "delta": -1
         }
       ]
     }

@@ -1,12 +1,16 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?ledgerIds=best-online&orderId=345345&startTimestamp=&endTimestamp=&operationType=CREDIT&transactionType=points&page=0&size=100"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?ledgerIds=PointsLedger1203&orderId=3450&startTimestamp=&endTimestamp=&operationType=CREDIT&transactionType=points&page=0&size=100"
 method: GET
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 queryParams:
-  ledgerIds: best-online
-  orderId: "345345"
+  ledgerIds: PointsLedger1203
+  orderId: "3450"
   startTimestamp: ""
   endTimestamp: ""
   operationType: CREDIT

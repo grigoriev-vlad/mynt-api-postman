@@ -3,17 +3,18 @@ url: "{{url-programs}}/v1/members/{{memberID}}/spendband-campaigns/{{CampaignID}
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
 body:
   type: json
   content: "{\r
 
-    \  \"channel\": \"CALL_CENTER\",\r
+    \  \"channel\": \"WEB\",\r
 
-    \  \"startDate\": \"2026-11-15\"\r
+    \  \"startDate\": \"2026-11-21\"\r
 
     }"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 2000
+order: 3000

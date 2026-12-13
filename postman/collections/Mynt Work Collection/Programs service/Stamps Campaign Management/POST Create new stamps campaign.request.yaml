@@ -7,77 +7,19 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-dates\",\r
+    \  \"code\": \"campaign-dates1\",\r
 
     \  \"name\": \"Stamps campaign validating dates\",\r
 
     \r
 
-    \  \"requiresAllocation\": false,\r
-
-    \  \"requiresOptIn\": true,\r
-
-    \  \r
+    \ \r
 
     \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
+    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\"\r
 
     \  \r
-
-    \  \"earnStartTimestamp\": \"2026-09-01T00:00:00.000+03:00\",\r
-
-    \  \"earnEndTimestamp\": \"2026-10-15T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"redeemStartTimestamp\": \"2026-02-01T00:00:00.000+03:00\",\r
-
-    \  \"redeemEndTimestamp\": \"2026-05-20T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"digitalLedgerId\": \"campaign1-online\",\r
-
-    \  \r
-
-    \  \"nonDigitalLedgerId\": \"campaign1-offline\",\r
-
-    \  \r
-
-    \  \"temporalLedgerId\": \"campaign1-temporal\",\r
-
-    \r
-
-    \  \"offersLedgerId\": \"test\",\r
-
-    \  \r
-
-    \  \"offerPool\": \"campaign1\",\r
-
-    \  \r
-
-    \  \"participationClassifierCode\": \"campaign_m_classifier\",\r
-
-    \  \r
-
-    \  \"initialRewardCode\": \"campaign1-freeStamps\",\r
-
-    \  \r
-
-    \  \"isPointsConversionEnabled\": true,\r
-
-    \  \"pointsConversionRatio\": 1,\r
-
-    \  \r
-
-    \  \"isFreeStampsEnabled\": true,\r
-
-    \  \"freeStampsAmount\": 10,\r
-
-    \  \r
-
-    \  \"isStampsTransferEnabled\": true\r
 
     }"
 auth:

@@ -1,24 +1,16 @@
 $kind: http-request
-url: "{{url-knox-service}}/v6/payments/6aedcb0d1429db2ecadac579/finalize"
+url: "{{url-knox-service}}/v6/payments/6b1c026388e9d34fb74b413a/finalize"
 method: POST
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
   X-Tenant-Id: "{{X-Tenant-Id}}"
-  idempotency-key: "{{$guid}}"
+  idempotency-key: 123e4567-e89b-12d3-a456-426614174002
   Content-Type: application/json
 body:
   type: json
   content: |-
     {
-      "customerReference": "{{memberID}}",
-      "amounts": [
-        {
-          "amount": {
-            "value": "38.00",
-            "assetCode": "EUR"
-          }
-        }
-      ]
+      "customerReference": "{{memberID}}"
     }
 auth:
   type: bearer

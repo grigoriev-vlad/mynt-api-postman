@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/test-empty-110894-20261124-online?customerReference={{memberID}}"
+url: "{{url-knox-service}}/v2/ledgers/test-ledger?customerReference={{memberID}}"
 method: GET
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"

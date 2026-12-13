@@ -10,12 +10,13 @@ body:
       "cardNumber": "{{cardID}}",
       "metadata": {
         "storeId": "1234",
-        /*"posId": "456",
+        "posId": "456",
         "cashierId": "789",
         "transactionId": "012",
-        */"orderId": "345",
-        "businessDate": "2026-11-26",
-        "startTransactionTimestamp": "2026-11-26T15:10:44.231Z"
+        "orderId": "345",
+        "reservationId": "3450",
+        "businessDate": "2026-12-13",
+        "startTransactionTimestamp": "2026-12-13T15:10:44.231Z"
       }
     }
 auth:

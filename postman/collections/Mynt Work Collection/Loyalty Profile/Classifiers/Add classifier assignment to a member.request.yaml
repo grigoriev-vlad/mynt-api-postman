@@ -7,13 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"DELETE-Household\",\r
+    \  \"code\": \"campaign-for-transfersmock-classifier\",\r
 
-    \  \"value\": \"DELETED-H\",\r
-
-    \  \"startDate\": \"2026-10-01\",\r
-
-    \  \"endDate\": \"2026-12-31\"\r
+    \  \"value\": \"campaign-for-transfersmock-classifier\"\r
 
     }"
 auth:

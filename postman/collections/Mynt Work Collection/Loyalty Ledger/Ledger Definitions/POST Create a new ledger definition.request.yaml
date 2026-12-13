@@ -7,17 +7,17 @@ body:
   type: json
   content: "{\r
 
-    \    \"ledgerId\": \"test\",\r
+    \    \"ledgerId\": \"PersonalOffers\",\r
 
-    \    \"ledgerName\": \"test\",\r
+    \    \"ledgerName\": \"PersonalOffers\",\r
 
-    \    \"ledgerType\": \"VALUE\",\r
+    \    \"ledgerType\": \"OFFER\",\r
 
-    \    \"assetCode\": \"EUR\",\r
+    \    \"assetCode\": null,\r
 
     \    \"startTimestamp\": \"2026-01-01T00:00:01.335Z\",\r
 
-    \    \"endTimestamp\": \"2026-12-31T00:00:01.335Z\",\r
+    \    \"endTimestamp\": \"2027-12-31T00:00:01.335Z\",\r
 
     \    \"allocationPolicy\": {\r
 

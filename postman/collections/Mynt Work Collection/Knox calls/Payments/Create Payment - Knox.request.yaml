@@ -4,7 +4,7 @@ method: POST
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
   X-Tenant-Id: "{{X-Tenant-Id}}"
-  idempotency-key: "{{$guid}}"
+  idempotency-key: 123e4567-e89b-12d3-a456-426614174002
   Content-Type: application/json
   X-Client-Platform: web
 body:
@@ -14,17 +14,17 @@ body:
       "customerReference": "{{memberID}}",
       "externalReference": "order594a48d59026-4f29-ab4b-83c599a76327",
       "description": "AH Premium order 3299942",
-      "expiresAt": "2026-11-30T23:59:59Z",
+      "expiresAt": "2026-12-30T23:59:59Z",
       "transactions": [
         {
           "amount": {
-            "value": "100",
-            "assetCode": "POINT"
+            "value": "10",
+            "assetCode": "EUR"
                             
           },
           "fundingSourceDetails": {
-            "source": "tgerterter",
-            "ledgerId": "points-asset",
+            "source": "LEDGER",
+            "ledgerId": "test-ledgerEUR",
             "classification": "STORE_REDEMPTION"
           }
         }

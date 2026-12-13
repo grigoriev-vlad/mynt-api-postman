@@ -3,8 +3,9 @@ url: "{{url-programs}}/v1/members/{{memberID}}/spendband-campaigns"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 1000
+order: 2000

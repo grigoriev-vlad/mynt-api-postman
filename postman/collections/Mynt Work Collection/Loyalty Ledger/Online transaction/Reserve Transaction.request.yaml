@@ -2,28 +2,36 @@ $kind: http-request
 url: "{{url-ledger-proxy}}/v1/online/transactions/reserve"
 method: POST
 headers:
-  accept: application/json
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  Content-Type: application/json
-  X-Use-Mock: "true"
+  - key: accept
+    value: application/json
+    disabled: false
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+    disabled: false
+  - key: Content-Type
+    value: application/json
+    disabled: false
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "12345",
+      "orderId": "1",
       "reservationId": "",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "12345",
-        "businessDate": "2026-09-08",
-        "startTransactionTimestamp": "2026-09-08T12:40:58.175Z"
+        "storeId": "10",
+        "businessDate": "2026-12-13",
+        "startTransactionTimestamp": "2026-12-13T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "97",
-          "delta": 10
+          "code": "test-ledger",
+          "delta": -100
         }
       ]
     }

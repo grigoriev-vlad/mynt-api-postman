@@ -1,14 +1,11 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/campaign-demo3?customerReference=110250"
+url: "{{url-knox-service}}/v2/ledgers/PersonalOffers?customerReference={{memberID}}"
 method: GET
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
   X-Tenant-Id: "{{X-Tenant-Id}}"
 queryParams:
-  - key: customerReference
-    value: "110250"
-    disabled: false
-    description: ""
+  customerReference: "{{memberID}}"
 auth:
   type: bearer
   credentials:

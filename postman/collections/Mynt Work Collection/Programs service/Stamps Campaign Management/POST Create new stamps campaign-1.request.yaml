@@ -4,13 +4,14 @@ url: "{{url-programs}}/v1/stamps-campaigns"
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
+  X-Use-Mock: "true"
 body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-demo12022026\",\r
+    \  \"code\": \"campaign-for-transfers-mock\",\r
 
-    \  \"name\": \"campaign-demo12022026\",\r
+    \  \"name\": \"campaign-for-transfers-mock\",\r
 
     \r
 
@@ -38,19 +39,19 @@ body:
 
     \  \r
 
-    \  \"digitalLedgerId\": \"campaign-demo12022026-online\",\r
+    \  \"digitalLedgerId\": \"local-ledger\",\r
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign-demo12022026-offline\",\r
+    \  \"nonDigitalLedgerId\": \"campaign-for-transfersmock-offline\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign-demo12022026-temporal\",\r
+    \  \"temporalLedgerId\": \"campaign-for-transfersmock-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"campaign-demo12022026\",\r
+    \  \"offersLedgerId\": \"campaign-for-transfersmock\",\r
 
     \  \r
 
@@ -58,11 +59,11 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign-demo12022026-classifier\",\r
+    \  \"participationClassifierCode\": \"campaign-for-transfersmock-classifier\",\r
 
     \r
 
-    \  \"freeStampsRewardCode\": \"campaign-demo12022026-freeStamps\",\r
+    \  \"freeStampsRewardCode\": \"campaign-for-transfersmock-freeStamps\",\r
 
     \r
 

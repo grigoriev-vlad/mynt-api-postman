@@ -19,19 +19,19 @@ body:
 
     \    {\r
 
-    \      \"offerId\": \"Offer1\",\r
+    \      \"offerId\": \"10262026\",\r
 
-    \      \"offerAmount\": 5,\r
+    \      \"offerAmount\": 10,\r
 
-    \      \"effectiveAt\": \"2026-11-26T00:00:00.000+03:00\",\r
+    \      \"effectiveAt\": \"2026-12-13T00:00:00.000+03:00\",\r
 
-    \      \"expiresAt\": \"2026-12-10T00:00:00.000+03:00\"\r
+    \      \"expiresAt\": \"2026-12-20T00:00:00.000+03:00\"\r
 
     \    }\r
 
     \    ],\r
 
-    \"description\": [],\r
+    \"description\": [ {\"language\": \"en\", \"text\": \"test\"}],\r
 
     \  \"metadata\": {}\r
 
