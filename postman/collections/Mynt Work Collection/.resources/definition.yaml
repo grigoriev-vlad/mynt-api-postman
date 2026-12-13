@@ -2,4 +2,3 @@ $kind: collection
 variables:
   - key: json_web_token_11ob
     secret: true
-    disabled: false

@@ -24,23 +24,18 @@ body:
     }"
 scripts:
   - type: afterResponse
-    code: "pm.test(\"Issue token\", function () {\r
+    code: |-
+      pm.test("Issue token", function () {
+          pm.response.to.have.status(200);
+      });
 
-      \    pm.response.to.have.status(200);\r
-
-      });\r
-
-      \r
-
-      var jsonData = pm.response.json();\r
-
-      pm.environment.set(\"ciam_token\", jsonData.token);"
+      var jsonData = pm.response.json();
+      pm.environment.set("ciam_token", jsonData.token);
     language: text/javascript
   - type: beforeRequest
-    code: "// Current time + 1 hour in Unix epoch seconds\r
-
-      const nowPlus1Hour = Math.floor(Date.now() / 1000) + (60 * 60);\r
-
-      pm.environment.set(\"timestamp_1h\", nowPlus1Hour);"
+    code: |-
+      // Current time + 1 hour in Unix epoch seconds
+      const nowPlus1Hour = Math.floor(Date.now() / 1000) + (60 * 60);
+      pm.environment.set("timestamp_1h", nowPlus1Hour);
     language: text/javascript
 order: 1000

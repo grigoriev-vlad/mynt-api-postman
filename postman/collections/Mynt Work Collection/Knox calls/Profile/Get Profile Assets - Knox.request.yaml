@@ -4,7 +4,6 @@ method: GET
 headers:
   - key: X-Sub-Merchant-Id
     value: "{{X-Sub-Merchant-Id}}"
-    disabled: false
   - key: X-Tenant-Id
     value: "{{X-Tenant-Id}}"
     disabled: true

@@ -26,28 +26,18 @@ scripts:
     code: pm.test('Status code is 200', function () { pm.response.to.have.status(200); });
     language: text/javascript
   - type: beforeRequest
-    code: "const script = [\r
-
-      \  'import com.aholddelhaize.mynt.core.data.source.TenantContext',\r
-
-      \  'import com.aholddelhaize.loyalty.promotions.jobs.rewardachievement.RewardAchievementCronTask',\r
-
-      \  '',\r
-
-      \  'def tenantId = TenantContext.getTenantId()',\r
-
-      \  'def task = ctx.getBean(RewardAchievementCronTask.class)',\r
-
-      \  '',\r
-
-      \  'task.processRewardAchievements(tenantId)',\r
-
-      \  '',\r
-
-      \  'out.println(\"Reward-achievement workflow start requested.\")',\r
-
-      ].join('\\n');\r
-
-      pm.environment.set(\"groovyScript\", JSON.stringify(script).slice(1, -1));"
+    code: |-
+      const script = [
+        'import com.aholddelhaize.mynt.core.data.source.TenantContext',
+        'import com.aholddelhaize.loyalty.promotions.jobs.rewardachievement.RewardAchievementCronTask',
+        '',
+        'def tenantId = TenantContext.getTenantId()',
+        'def task = ctx.getBean(RewardAchievementCronTask.class)',
+        '',
+        'task.processRewardAchievements(tenantId)',
+        '',
+        'out.println("Reward-achievement workflow start requested.")',
+      ].join('\n');
+      pm.environment.set("groovyScript", JSON.stringify(script).slice(1, -1));
     language: text/javascript
 order: 6000

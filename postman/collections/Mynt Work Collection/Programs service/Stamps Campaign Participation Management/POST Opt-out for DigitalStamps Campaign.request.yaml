@@ -4,7 +4,6 @@ method: POST
 headers:
   - key: X-Tenant-Id
     value: "{{X-Tenant-Id}}"
-    disabled: false
   - key: X-Use-Mock
     value: "true"
     disabled: true
