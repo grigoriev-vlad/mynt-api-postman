@@ -1,25 +1,24 @@
 
-name: Postman sync
+name: GitHub to Postman sync
 
 on:
   push:
     branches: ["main"]
 
 concurrency:
-  group: postman-sync-${{ github.ref }}
-  cancel-in-progress: true
+  group: postman-sync-main
+  cancel-in-progress: false
 
 permissions:
   contents: read
 
 jobs:
   postman-sync:
-    name: Postman sync
+    name: Push changes to Postman
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           persist-credentials: false
 
@@ -27,4 +26,4 @@ jobs:
         uses: postmanlabs/postman-cli-action@v1
         with:
           api-key: ${{ secrets.POSTMAN_API_KEY }}
-          command: postman workspace push --yes --verbose
+          command: workspace push --yes --verbose

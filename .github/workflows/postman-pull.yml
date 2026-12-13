@@ -1,0 +1,49 @@
+
+name: Postman to GitHub sync
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+
+  workflow_dispatch:
+
+concurrency:
+  group: postman-sync-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pull-workspace:
+    name: Pull changes from Postman
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Postman CLI
+        run: |
+          curl -o- "https://dl-cli.pstmn.io/install/unix.sh" | sh
+
+      - name: Pull workspace
+        env:
+          POSTMAN_API_KEY: ${{ secrets.POSTMAN_API_KEY }}
+        run: |
+          postman workspace pull --yes --verbose
+
+      - name: Commit and push changes
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            git add -A
+            git commit -m "chore: sync Postman workspace to GitHub"
+            git push origin HEAD:main
+          else
+            echo "No changes detected."
+          fi
