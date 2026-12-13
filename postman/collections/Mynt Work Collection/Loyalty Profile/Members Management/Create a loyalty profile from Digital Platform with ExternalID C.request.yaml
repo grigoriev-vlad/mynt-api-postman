@@ -37,106 +37,55 @@ auth:
     token: "{{ciam_token}}"
 scripts:
   - type: afterResponse
-    code: "pm.test(\"Create member - 201 Created\", function () {\r
+    code: |-
+      pm.test("Create member - 201 Created", function () {
+          pm.response.to.have.status(201);
+      });
 
-      \    pm.response.to.have.status(201);\r
+      if (pm.response.code === 201) {
+          const jsonData = pm.response.json();
 
-      });\r
+          // Values can sit at different nesting levels depending on endpoint, so search recursively.
+          function findValue(source, key) {
+              if (source === null || typeof source !== "object") return undefined;
+              if (Array.isArray(source)) {
+                  for (const item of source) {
+                      const found = findValue(item, key);
+                      if (found !== undefined) return found;
+                  }
+                  return undefined;
+              }
+              if (Object.prototype.hasOwnProperty.call(source, key) && source[key] !== null) {
+                  return source[key];
+              }
+              for (const nested of Object.values(source)) {
+                  const found = findValue(nested, key);
+                  if (found !== undefined) return found;
+              }
+              return undefined;
+          }
 
-      \r
+          const mappings = [
+              { responseKey: "memberId",   envVar: "memberID" },
+              { responseKey: "householdId", envVar: "householdID" },
+              { responseKey: "id",          envVar: "externalID" },
+              { responseKey: "key",         envVar: "lockKey" },
+              { responseKey: "cardNumber",  envVar: "cardID" }
+          ];
 
-      if (pm.response.code === 201) {\r
+          mappings.forEach(function (m) {
+              const value = findValue(jsonData, m.responseKey);
+              if (value !== undefined) {
+                  pm.environment.set(m.envVar, String(value));
+                  console.log(m.envVar + " = " + value);
+              } else {
+                  console.warn("Not found in response: " + m.responseKey);
+              }
+          });
 
-      \    const jsonData = pm.response.json();\r
-
-      \r
-
-      \    // Values can sit at different nesting levels depending on endpoint,
-      so search recursively.\r
-
-      \    function findValue(source, key) {\r
-
-      \        if (source === null || typeof source !== \"object\") return
-      undefined;\r
-
-      \        if (Array.isArray(source)) {\r
-
-      \            for (const item of source) {\r
-
-      \                const found = findValue(item, key);\r
-
-      \                if (found !== undefined) return found;\r
-
-      \            }\r
-
-      \            return undefined;\r
-
-      \        }\r
-
-      \        if (Object.prototype.hasOwnProperty.call(source, key) &&
-      source[key] !== null) {\r
-
-      \            return source[key];\r
-
-      \        }\r
-
-      \        for (const nested of Object.values(source)) {\r
-
-      \            const found = findValue(nested, key);\r
-
-      \            if (found !== undefined) return found;\r
-
-      \        }\r
-
-      \        return undefined;\r
-
-      \    }\r
-
-      \r
-
-      \    const mappings = [\r
-
-      \        { responseKey: \"memberId\",   envVar: \"memberID\" },\r
-
-      \        { responseKey: \"householdId\", envVar: \"householdID\" },\r
-
-      \        { responseKey: \"id\",          envVar: \"externalID\" },\r
-
-      \        { responseKey: \"key\",         envVar: \"lockKey\" },\r
-
-      \        { responseKey: \"cardNumber\",  envVar: \"cardID\" }\r
-
-      \    ];\r
-
-      \r
-
-      \    mappings.forEach(function (m) {\r
-
-      \        const value = findValue(jsonData, m.responseKey);\r
-
-      \        if (value !== undefined) {\r
-
-      \            pm.environment.set(m.envVar, String(value));\r
-
-      \            console.log(m.envVar + \" = \" + value);\r
-
-      \        } else {\r
-
-      \            console.warn(\"Not found in response: \" + m.responseKey);\r
-
-      \        }\r
-
-      \    });\r
-
-      \r
-
-      \    pm.test(\"Environment variables saved\", function () {\r
-
-      \        pm.expect(pm.environment.get(\"memberID\")).to.not.be.undefined;\
-      \r
-
-      \    });\r
-
-      }"
+          pm.test("Environment variables saved", function () {
+              pm.expect(pm.environment.get("memberID")).to.not.be.undefined;
+          });
+      }
     language: text/javascript
 order: 7000

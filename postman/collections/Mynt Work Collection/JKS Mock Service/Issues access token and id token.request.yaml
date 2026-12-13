@@ -8,16 +8,12 @@ queryParams:
   decoded: "true"
 scripts:
   - type: afterResponse
-    code: "pm.test(\"Issue token\", function () {\r
+    code: |-
+      pm.test("Issue token", function () {
+          pm.response.to.have.status(200);
+      });
 
-      \    pm.response.to.have.status(200);\r
-
-      });\r
-
-      \r
-
-      var jsonData = pm.response.json();\r
-
-      pm.environment.set(\"ciam_token\", jsonData.access_token.jwt);"
+      var jsonData = pm.response.json();
+      pm.environment.set("ciam_token", jsonData.access_token.jwt);
     language: text/javascript
 order: 2000

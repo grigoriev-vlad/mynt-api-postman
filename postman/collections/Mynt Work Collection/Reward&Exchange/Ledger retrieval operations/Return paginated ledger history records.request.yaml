@@ -4,7 +4,6 @@ method: GET
 headers:
   - key: X-Tenant-Id
     value: "{{X-Tenant-Id}}"
-    disabled: false
   - key: X-Use-Mock
     value: "true"
     disabled: true
@@ -21,5 +20,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-examples: .resources/Return paginated ledger history records.resources/examples
 order: 2013

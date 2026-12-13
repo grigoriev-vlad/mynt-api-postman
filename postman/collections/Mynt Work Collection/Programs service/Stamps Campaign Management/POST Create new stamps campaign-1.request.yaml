@@ -4,88 +4,27 @@ url: "{{url-programs}}/v1/stamps-campaigns"
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
 body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-for-transfers-mock\",\r
+    \  \"code\": \"campaign-dates1\",\r
 
-    \  \"name\": \"campaign-for-transfers-mock\",\r
+    \  \"name\": \"Stamps campaign validating dates\",\r
 
     \r
 
-    \  \"requiresAllocation\": true,\r
-
-    \  \"requiresOptIn\": true,\r
-
-    \  \r
+    \ \r
 
     \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
+    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\"\r
 
     \  \r
-
-    \  \"earnStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
-
-    \  \"earnEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"redeemStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
-
-    \  \"redeemEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
-
-    \  \r
-
-    \  \"digitalLedgerId\": \"local-ledger\",\r
-
-    \  \r
-
-    \  \"nonDigitalLedgerId\": \"campaign-for-transfersmock-offline\",\r
-
-    \  \r
-
-    \  \"temporalLedgerId\": \"campaign-for-transfersmock-temporal\",\r
-
-    \r
-
-    \  \"offersLedgerId\": \"campaign-for-transfersmock\",\r
-
-    \  \r
-
-    \  \"offerPool\": \"STAMPS\",\r
-
-    \  \r
-
-    \  \"participationClassifierCode\": \"campaign-for-transfersmock-classifier\",\r
-
-    \r
-
-    \  \"freeStampsRewardCode\": \"campaign-for-transfersmock-freeStamps\",\r
-
-    \r
-
-    \  \r
-
-    \  \"isPointsConversionEnabled\": true,\r
-
-    \  \"pointsConversionRatio\": 1,\r
-
-    \  \r
-
-    \  \"isFreeStampsEnabled\": true,\r
-
-    \  \"freeStampsAmount\": 100,\r
-
-    \  \r
-
-    \  \"isStampsTransferEnabled\": true\r
 
     }"
 auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 3323
+order: 4000

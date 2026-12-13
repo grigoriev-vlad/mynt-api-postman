@@ -7,21 +7,7 @@ body:
   type: json
   content: "{\r
 
-    \  \"cardNumber\": \"0450980001465\",\r
-
-    \  \"memberId\": null,\r
-
-    \  \"householdId\": null,\r
-
-    \  \"searchByExternalSystem\": {\r
-
-    \    \"system\": \"dpl\",\r
-
-    \    \"id\": null\r
-
-    \  },\r
-
-    \  \"searchByAttributes\": {\r
+    \"searchByAttributes\": {\r
 
     \    \"operation\": \"AND\",\r
 
@@ -31,7 +17,7 @@ body:
 
     \        \"key\": \"MOBILE_PHONE_NUMBER\",\r
 
-    \        \"value\": null\r
+    \        \"value\": \"3456345645645\"\r
 
     \      }\r
 
@@ -44,4 +30,4 @@ auth:
   type: bearer
   credentials:
     token: "{{ciam_token}}"
-order: 12000
+order: 10000
