@@ -33,7 +33,7 @@ jobs:
 
       - name: Validate workspace
         run: |
-          postman workspace lint --verbose
+          postman workspace lint
 
       - name: Push workspace to Postman
         uses: postmanlabs/postman-cli-action@v1
