@@ -1,6 +1,6 @@
 $kind: http-request
-url: https://br-qa1.svc.maxi.rs/site/restapi/stamps-campaign?id=ms-en-campaign
+url: https://br-qa1.svc.maxi.rs/site/restapi/stamps-campaign?id=demo-sr
 method: GET
 queryParams:
-  id: ms-en-campaign
+  id: demo-sr
 order: 8000

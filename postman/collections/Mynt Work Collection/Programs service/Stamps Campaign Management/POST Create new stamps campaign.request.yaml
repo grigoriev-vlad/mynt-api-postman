@@ -8,9 +8,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-for-transfers-mock2\",\r
+    \  \"code\": \"campaign-demo1216\",\r
 
-    \  \"name\": \"campaign-for-transfers-mock\",\r
+    \  \"name\": \"campaign-demo1216\",\r
 
     \r
 
@@ -42,15 +42,15 @@ body:
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign-for-transfersmock-offline\",\r
+    \  \"nonDigitalLedgerId\": \"campaign-demo1216-offline\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign-for-transfersmock-temporal\",\r
+    \  \"temporalLedgerId\": \"campaign-demo1216-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"campaign-for-transfersmock\",\r
+    \  \"offersLedgerId\": \"campaign-demo1216\",\r
 
     \  \r
 
@@ -58,7 +58,7 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign-for-transfersmock-classifier\",\r
+    \  \"participationClassifierCode\": \"campaign-demo1216-classifier\",\r
 
     \r
 

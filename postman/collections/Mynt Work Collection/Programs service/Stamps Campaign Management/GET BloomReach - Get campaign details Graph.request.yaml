@@ -1,5 +1,5 @@
 $kind: http-request
-url: https://www-uat.maxi.rs/api/v1/
+url: https://www-qa1.maxi.rs/api/v1/
 method: POST
 body:
   type: graphql
@@ -39,7 +39,7 @@ body:
       }"
     variables: "{\r
 
-      \  \"campaignId\": \"ms-en-campaign\"\r
+      \  \"campaignId\": \"demo-sr\"\r
 
       }"
 order: 9000
