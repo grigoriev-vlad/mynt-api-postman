@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions/dll-ledger-c4e2b01b-02e2-4dfa-811c-cd0a0150fd0f"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions/POINTS_BALANCE"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

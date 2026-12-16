@@ -1,0 +1,45 @@
+$kind: http-request
+url: https://www-uat.maxi.rs/api/v1/
+method: POST
+body:
+  type: graphql
+  content:
+    query: "query CmsStampsCampaign($campaignId: String!) {\r
+
+      \  cmsStampsCampaign(campaignId: $campaignId) {\r
+
+      \    backgroundColor\r
+
+      \    language\r
+
+      \    title\r
+
+      \    description\r
+
+      \    disclaimer\r
+
+      \    disclaimerPageUrl\r
+
+      \    stampsPerRow\r
+
+      \    stampsPerRowMobile\r
+
+      \    stampsPerCard\r
+
+      \    stampImage\r
+
+      \    placeholderImage\r
+
+      \    campaignBannerImage\r
+
+      \    campaignLogoImage\r
+
+      \  }\r
+
+      }"
+    variables: "{\r
+
+      \  \"campaignId\": \"ms-en-campaign\"\r
+
+      }"
+order: 9000

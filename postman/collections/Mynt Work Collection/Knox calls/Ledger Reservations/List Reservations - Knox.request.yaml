@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/camp-summer-2026/reservations?customerReference={{memberID}}"
+url: "{{url-knox-service}}/v2/ledgers/test-ledger/reservations?customerReference={{memberID}}"
 method: GET
 headers:
   X-Sub-Merchant-Id: "{{X-Sub-Merchant-Id}}"
@@ -9,5 +9,5 @@ queryParams:
 auth:
   type: bearer
   credentials:
-    token: "{{azure_token}}"
+    token: "{{vault:azure_token}}"
 order: 2000

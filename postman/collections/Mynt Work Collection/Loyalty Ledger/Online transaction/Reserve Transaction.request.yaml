@@ -16,13 +16,13 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "1",
+      "orderId": "2",
       "reservationId": "",
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-12-13",
-        "startTransactionTimestamp": "2026-12-13T12:40:58.175Z"
+        "businessDate": "2026-12-15",
+        "startTransactionTimestamp": "2026-12-15T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {

@@ -8,7 +8,7 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-for-transfers-mock\",\r
+    \  \"code\": \"campaign-for-transfers-mock2\",\r
 
     \  \"name\": \"campaign-for-transfers-mock\",\r
 

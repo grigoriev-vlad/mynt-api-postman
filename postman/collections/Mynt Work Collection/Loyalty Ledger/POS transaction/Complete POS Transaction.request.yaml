@@ -18,14 +18,14 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "314437",
+        "storeId": "34144437",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "019",
         "reservationId": "3456",
         "orderId": "350",
-        "businessDate": "2026-12-13",
-        "startTransactionTimestamp": "2026-12-13T15:15:44.231Z"
+        "businessDate": "2026-12-10",
+        "startTransactionTimestamp": "2026-12-10T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
