@@ -7,9 +7,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"5EURVoucher_error\",\r
+    \  \"code\": \"5EURVoucher_error1\",\r
 
-    \  \"name\": \"5EURVoucher_error\",\r
+    \  \"name\": \"5EURVoucher_error1\",\r
 
     \  \"enabled\": true,\r
 
