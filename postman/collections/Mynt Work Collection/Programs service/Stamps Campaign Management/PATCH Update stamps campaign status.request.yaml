@@ -1,9 +1,12 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/19/status"
+url: "{{url-programs}}/v1/stamps-campaigns/75/status"
 method: PATCH
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: "{\r

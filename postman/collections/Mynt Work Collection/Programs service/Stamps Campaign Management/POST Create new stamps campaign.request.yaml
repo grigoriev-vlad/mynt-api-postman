@@ -2,15 +2,18 @@ $kind: http-request
 url: "{{url-programs}}/v1/stamps-campaigns"
 method: POST
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-demo1216\",\r
+    \  \"code\": \"campaign-demo12184\",\r
 
-    \  \"name\": \"campaign-demo1216\",\r
+    \  \"name\": \"campaign-demo12184\",\r
 
     \r
 
@@ -38,19 +41,19 @@ body:
 
     \  \r
 
-    \  \"digitalLedgerId\": \"local-ledger\",\r
+    \  \"digitalLedgerId\": \"campaign-demo12184-online\",\r
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign-demo1216-offline\",\r
+    \  \"nonDigitalLedgerId\": \"campaign-demo12184-offline\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign-demo1216-temporal\",\r
+    \  \"temporalLedgerId\": \"campaign-demo12184-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"campaign-demo1216\",\r
+    \  \"offersLedgerId\": \"campaign-demo12184\",\r
 
     \  \r
 
@@ -58,11 +61,11 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign-demo1216-classifier\",\r
+    \  \"participationClassifierCode\": \"campaign-demo12184-classifier\",\r
 
     \r
 
-    \  \"freeStampsRewardCode\": \"campaign-for-transfersmock-freeStamps\",\r
+    \  \"freeStampsRewardCode\": \"campaign-demo12184-freeStamps\",\r
 
     \r
 

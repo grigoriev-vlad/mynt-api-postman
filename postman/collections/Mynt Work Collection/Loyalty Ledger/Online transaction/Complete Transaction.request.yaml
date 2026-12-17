@@ -16,24 +16,24 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "5645133333152",
+      "orderId": "56451333333152",
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-12-15",
-        "startTransactionTimestamp": "2026-12-15T13:07:47.386Z"
+        "businessDate": "2026-12-17",
+        "startTransactionTimestamp": "2026-12-17T13:07:47.386Z"
       },
       "ledgerUpdates":
       [
         {
           "type": "VALUE",
           "code": "test-ledger",
-          "delta": 50
+          "delta": -50
         },
             {
           "type": "VALUE",
           "code": "test-ledger",
-          "delta": -5
+          "delta": 500
         }
       ]
     }

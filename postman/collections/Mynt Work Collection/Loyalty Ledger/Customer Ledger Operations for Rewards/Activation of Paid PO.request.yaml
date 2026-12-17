@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/PAID_OFFERS/paid-offers"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/BURN_OFFER/paid-offers"
 method: POST
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -14,17 +14,17 @@ body:
 
     \  \"exchangeType\": \"ACTIVATION\",\r
 
-    \  \"offerId\": \"11172026\",\r
+    \  \"offerId\": \"12172026\",\r
 
     \  \"offerAmount\": 1,\r
 
-    \  \"effectiveAt\": \"2026-10-05T00:00:00.000+03:00\",\r
+    \  \"effectiveAt\": \"2026-12-17T00:00:00.000+03:00\",\r
 
-    \  \"expiresAt\": \"2026-11-10T00:00:00.000+03:00\",\r
+    \  \"expiresAt\": \"2026-12-25T00:00:00.000+03:00\",\r
 
-    \  \"balanceLedgerId\": \"PAID_OFFERS\",\r
+    \  \"balanceLedgerId\": \"BURN_OFFER\",\r
 
-    \  \"balanceAmount\": 100,\r
+    \  \"balanceAmount\": 50,\r
 
     \  \"description\": [\r
 

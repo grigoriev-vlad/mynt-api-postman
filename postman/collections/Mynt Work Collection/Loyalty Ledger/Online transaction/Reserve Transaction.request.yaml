@@ -21,8 +21,8 @@ body:
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-12-15",
-        "startTransactionTimestamp": "2026-12-15T12:40:58.175Z"
+        "businessDate": "2026-12-17",
+        "startTransactionTimestamp": "2026-12-17T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {
