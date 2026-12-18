@@ -10,5 +10,5 @@ headers:
 auth:
   type: bearer
   credentials:
-    token: "{{azure_token}}"
+    token: "{{vault:azure_token}}"
 order: 8000

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/ledgers/best-online/redemption"
+url: "{{url-reward-exchange}}/v1/ledgers/PersonalOffers/redemption"
 method: POST
 headers:
   - key: X-Tenant-Id
@@ -21,29 +21,23 @@ body:
 
     \  \"transactionType\": \"CUSTOMER_CARE_CORRECTION\",\r
 
-    \  \"offerId\": \"10242026\",\r
+    \  \"offerId\": \"10262026\",\r
 
     \  \"amount\": 3,\r
 
     \  \"description\": [\r
 
-    \    {\r
+    \    /*{\r
 
     \      \"language\": \"en\",\r
 
     \      \"text\": \"20 points were exchanged for 2 ${PROMOTION_NAME}\"\r
 
-    \    }\r
+    \    }*/\r
 
-    \  ],\r
+    \  ]\r
 
-    \  \"metadata\": {\r
-
-    \    \"additionalProp1\": {}\r
-
-    \  }\r
-
-    }"
+    \  }\r\n"
 auth:
   type: bearer
   credentials:

@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \    \"ledgerId\": \"POINTS_BALANCE\",\r
+    \    \"ledgerId\": \"PersonalOffers\",\r
 
-    \    \"ledgerName\": \"POINTS_BALANCE\",\r
+    \    \"ledgerName\": \"PersonalOffers\",\r
 
-    \    \"ledgerType\": \"VALUE\",\r
+    \    \"ledgerType\": \"OFFER\",\r
 
-    \    \"assetCode\": \"POINT\",\r
+    \    \"assetCode\": null,\r
 
     \    \"startTimestamp\": \"2026-01-01T00:00:01.335Z\",\r
 

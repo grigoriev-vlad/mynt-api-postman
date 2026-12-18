@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-knox-service}}/v2/ledgers/campaign-cleanup2-online?customerReference={{memberID}}"
+url: "{{url-knox-service}}/v2/ledgers/PersonalOffers?customerReference={{memberID}}"
 method: DELETE
 headers:
   - key: X-Sub-Merchant-Id
@@ -16,5 +16,5 @@ queryParams:
 auth:
   type: bearer
   credentials:
-    token: "{{azure_token}}"
-order: 5000
+    token: "{{vault:azure_token}}"
+order: 6000

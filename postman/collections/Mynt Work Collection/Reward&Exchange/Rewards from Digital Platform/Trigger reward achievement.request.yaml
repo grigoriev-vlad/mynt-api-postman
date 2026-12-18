@@ -8,9 +8,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"ACHIEVEMENT_REWARD\",\r
+    \  \"code\": \"earn-value\",\r
 
-    \  \"executionMode\": \"SYNC\"\r
+    \  \"executionMode\": \"ASYNC\"\r
 
     }"
 auth:

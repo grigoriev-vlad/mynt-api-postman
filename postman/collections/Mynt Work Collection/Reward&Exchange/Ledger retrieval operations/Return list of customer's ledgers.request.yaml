@@ -1,10 +1,10 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers?ledgerType=VALUE&additionalFields=offerDetails"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers?ledgerType=&additionalFields=offerDetails"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
 queryParams:
-  ledgerType: VALUE
+  ledgerType: ""
   additionalFields: offerDetails
 auth:
   type: bearer

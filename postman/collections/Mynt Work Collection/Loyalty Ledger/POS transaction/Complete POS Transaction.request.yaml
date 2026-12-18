@@ -18,22 +18,22 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "341244437",
+        "storeId": "3444412434437",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "019",
         "reservationId": "3456",
         "orderId": "350",
-        "businessDate": "2026-12-17",
-        "startTransactionTimestamp": "2026-12-17T15:15:44.231Z"
+        "businessDate": "2026-12-18",
+        "startTransactionTimestamp": "2026-12-18T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
-          "type": "VALUE",
-          "code": "BURN_OFFER",
-          "delta": 500
-        }
-      ]
+          "type": "OFFER",
+          "code": "10262026",
+          "delta": -10
+        }   
+          ]
     }
 auth:
   type: bearer
