@@ -1,4 +1,5 @@
 $kind: collection
+description: ""
 variables:
   - key: json_web_token_11ob
     secret: true
