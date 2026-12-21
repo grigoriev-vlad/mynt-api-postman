@@ -5,11 +5,12 @@ headers:
   accept: "*/*"
   X-Tenant-Id: "{{X-Tenant-Id}}"
   Content-Type: application/json
+  X-Use-Mock: "true"
 body:
   type: json
   content: |-
     {
-      "amountToTransfer": 146
+      "amountToTransfer": 10
     }
 auth:
   type: bearer

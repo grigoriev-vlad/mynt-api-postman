@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/25"
+url: "{{url-programs}}/v1/stamps-campaigns/70"
 method: PUT
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"
@@ -31,9 +31,9 @@ body:
 
     \  \r
 
-    \  \"redeemStartTimestamp\": \"2026-04-15T00:00:00.000+03:00\",\r
+    \  \"redeemStartTimestamp\": \"2026-09-15T00:00:00.000+03:00\",\r
 
-    \  \"redeemEndTimestamp\": \"2026-05-30T23:59:59.000+03:00\",\r
+    \  \"redeemEndTimestamp\": \"2026-12-30T23:59:59.000+03:00\",\r
 
     \  \r
 

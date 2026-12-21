@@ -8,7 +8,7 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"earn-value\",\r
+    \  \"code\": \"test-validation\",\r
 
     \  \"executionMode\": \"ASYNC\"\r
 

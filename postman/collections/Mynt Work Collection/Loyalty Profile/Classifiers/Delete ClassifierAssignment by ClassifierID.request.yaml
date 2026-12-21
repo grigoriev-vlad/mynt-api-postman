@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-loyalty-profile}}/v1/members/current/classifiers/MEMBER_TYPE"
+url: "{{url-loyalty-profile}}/v1/members/current/classifiers/campaign-for-transfersmock-classifier"
 method: DELETE
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

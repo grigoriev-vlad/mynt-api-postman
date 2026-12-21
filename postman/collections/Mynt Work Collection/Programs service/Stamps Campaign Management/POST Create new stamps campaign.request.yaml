@@ -11,9 +11,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-demo12184\",\r
+    \  \"code\": \"{{CampaignID}}\",\r
 
-    \  \"name\": \"campaign-demo12184\",\r
+    \  \"name\": \"{{CampaignID}}\",\r
 
     \r
 
@@ -25,35 +25,35 @@ body:
 
     \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\",  \r
+    \  \"endTimestamp\": \"2027-12-31T23:59:59.000+03:00\",  \r
 
     \  \r
 
     \  \"earnStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"earnEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
+    \  \"earnEndTimestamp\": \"2027-12-31T23:59:59.000+03:00\",\r
 
     \  \r
 
     \  \"redeemStartTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"redeemEndTimestamp\": \"2026-12-31T23:59:59.000+03:00\",\r
+    \  \"redeemEndTimestamp\": \"2027-12-31T23:59:59.000+03:00\",\r
 
     \  \r
 
-    \  \"digitalLedgerId\": \"campaign-demo12184-online\",\r
+    \  \"digitalLedgerId\": \"{{CampaignID}}-online\",\r
 
     \  \r
 
-    \  \"nonDigitalLedgerId\": \"campaign-demo12184-offline\",\r
+    \  \"nonDigitalLedgerId\": \"{{CampaignID}}-offline\",\r
 
     \  \r
 
-    \  \"temporalLedgerId\": \"campaign-demo12184-temporal\",\r
+    \  \"temporalLedgerId\": \"{{CampaignID}}-temporal\",\r
 
     \r
 
-    \  \"offersLedgerId\": \"campaign-demo12184\",\r
+    \  \"offersLedgerId\": \"{{CampaignID}}\",\r
 
     \  \r
 
@@ -61,11 +61,11 @@ body:
 
     \  \r
 
-    \  \"participationClassifierCode\": \"campaign-demo12184-classifier\",\r
+    \  \"participationClassifierCode\": \"{{CampaignID}}-classifier\",\r
 
     \r
 
-    \  \"freeStampsRewardCode\": \"campaign-demo12184-freeStamps\",\r
+    \  \"freeStampsRewardCode\": \"{{CampaignID}}-freeStamps\",\r
 
     \r
 
