@@ -10,7 +10,7 @@ body:
   type: json
   content: |-
     {
-      "token": "d7a12d6d1172d3671e5f5fb64674caab51741d5916017e68110306fa101509c3"
+      "token": "b6d80f18575755600eefbae597e00cd69feecc2d5e50fedf119bf263ca02a94d"
     }
 auth:
   type: bearer
