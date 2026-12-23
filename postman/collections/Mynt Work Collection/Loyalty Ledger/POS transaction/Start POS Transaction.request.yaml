@@ -10,6 +10,8 @@ body:
       "cardNumber": "{{cardID}}",
       "metadata": {
         "storeId": "1234",
+        "storeName": "test",
+        "test": "",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "012",

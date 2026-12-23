@@ -19,18 +19,20 @@ body:
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "34440034437",
+        "storeName": "test",
+        "test": "",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "019",
         "reservationId": "3456",
         "orderId": "350",
-        "businessDate": "2026-12-21",
-        "startTransactionTimestamp": "2026-12-21T15:15:44.231Z"
+        "businessDate": "2026-12-23",
+        "startTransactionTimestamp": "2026-12-23T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "test-ledger1",
+          "code": "test-ledger",
           "delta": 500
         }   
           ]
