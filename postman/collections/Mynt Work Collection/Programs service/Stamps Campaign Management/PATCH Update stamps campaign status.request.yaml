@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/70/status"
+url: "{{url-programs}}/v1/stamps-campaigns/24/status"
 method: PATCH
 headers:
   - key: X-Tenant-Id
@@ -9,7 +9,11 @@ headers:
     disabled: true
 body:
   type: json
-  content: "{\r\n  \"status\": \"INACTIVE\"\r\n}"
+  content: "{\r
+
+    \  \"status\": \"PREPARATION\"\r
+
+    }"
 auth:
   type: bearer
   credentials:

@@ -8,9 +8,9 @@ body:
   type: json
   content: "{\r
 
-    \  \"code\": \"campaign-dates1\",\r
+    \  \"code\": \"campaign-bloomreach\",\r
 
-    \  \"name\": \"Stamps campaign validating dates\",\r
+    \  \"name\": \"Stamps campaign for BloomReach\",\r
 
     \r
 
@@ -18,7 +18,7 @@ body:
 
     \  \"startTimestamp\": \"2026-01-01T00:00:00.000+03:00\",\r
 
-    \  \"endTimestamp\": \"2026-12-31T23:59:59.000+03:00\"\r
+    \  \"endTimestamp\": \"2028-12-31T23:59:59.000+03:00\"\r
 
     \  \r
 
