@@ -20,20 +20,17 @@ body:
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-12-17",
-        "startTransactionTimestamp": "2026-12-17T13:07:47.386Z"
+        "storeName": "test-store-name-alb",
+        "testAdditionalField": "hello, I am additional field for Online Complete transaction ALB",
+        "businessDate": "2026-12-24",
+        "startTransactionTimestamp": "2026-12-24T13:07:47.386Z"
       },
       "ledgerUpdates":
       [
-        {
-          "type": "VALUE",
-          "code": "test-ledger",
-          "delta": -50
-        },
             {
           "type": "VALUE",
           "code": "test-ledger",
-          "delta": 500
+          "delta": 200
         }
       ]
     }

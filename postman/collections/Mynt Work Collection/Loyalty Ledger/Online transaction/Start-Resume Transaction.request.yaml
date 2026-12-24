@@ -15,8 +15,10 @@ body:
       "reservationID": "1",
       "metadata": {
         "storeId": "10",
-        "businessDate": "2026-12-13",
-        "startTransactionTimestamp": "2026-12-13T12:39:16.870Z"
+        "storeName": "test-store-name-alb",
+        "testAdditionalField": "hello, I am additional field for ALB Online Start",
+        "businessDate": "2026-12-24",
+        "startTransactionTimestamp": "2026-12-24T12:39:16.870Z"
       }
     }
 auth:

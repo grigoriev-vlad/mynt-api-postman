@@ -20,15 +20,17 @@ body:
       "reservationId": "",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "10",
-        "businessDate": "2026-12-17",
-        "startTransactionTimestamp": "2026-12-17T12:40:58.175Z"
+        "storeId": "11",
+        "storeName": "test-store-name-alb",
+        "testAdditionalField": "hello, I am additional field for Online Reserve ALB",
+        "businessDate": "2026-12-24",
+        "startTransactionTimestamp": "2026-12-24T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
           "code": "test-ledger",
-          "delta": -100
+          "delta": -25
         }
       ]
     }

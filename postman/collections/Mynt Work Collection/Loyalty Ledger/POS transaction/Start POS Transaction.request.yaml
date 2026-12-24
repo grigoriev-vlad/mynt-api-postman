@@ -10,15 +10,15 @@ body:
       "cardNumber": "{{cardID}}",
       "metadata": {
         "storeId": "1234",
-        "storeName": "test",
-        "test": "",
+        "storeName": "test-store-name-alb",
+        "testAdditionalField": "hello, I am additional field for ALB POS Start",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "012",
         "orderId": "345",
         "reservationId": "3450",
-        "businessDate": "2026-12-17",
-        "startTransactionTimestamp": "2026-12-17T15:10:44.231Z"
+        "businessDate": "2026-12-24",
+        "startTransactionTimestamp": "2026-12-24T15:10:44.231Z"
       }
     }
 auth:

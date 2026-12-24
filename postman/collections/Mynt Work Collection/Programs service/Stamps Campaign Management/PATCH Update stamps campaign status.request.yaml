@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/24/status"
+url: "{{url-programs}}/v1/stamps-campaigns/25/status"
 method: PATCH
 headers:
   - key: X-Tenant-Id

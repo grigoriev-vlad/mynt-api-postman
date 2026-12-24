@@ -1,0 +1,42 @@
+$kind: http-request
+url: "{{url-programs}}/backoffice/groovy"
+method: POST
+headers:
+  Content-Type: application/json
+  X-Tenant-Id: "{{X-Tenant-Id}}"
+body:
+  type: json
+  content: "{\r
+
+    \  \"commitMode\": true,\r
+
+    \  \"params\": {},\r
+
+    \  \"script\": \"{{groovyScript}}\",\r
+
+    \  \"timeoutMs\": 50000\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{ciam_token}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('Status code is 200', function () { pm.response.to.have.status(200); });
+    language: text/javascript
+  - type: beforeRequest
+    code: |-
+      const script = [
+        'import com.aholddelhaize.mynt.loyalty.programs.campaign.jobs.allocationretry.StampsTransferAllocationRetryCronTask',
+        '',
+        'def task = ctx.getBean(StampsTransferAllocationRetryCronTask.class)',
+        'out.println("Running Transfer retry for tenant")',
+        '',
+        'def cleanupTask = task.retryStampsTransferAllocations()',
+        '',
+        'out.println("Stamps transfer allocation retry workflow start requested.")',
+      ].join('\n');
+      pm.environment.set("groovyScript", JSON.stringify(script).slice(1, -1));
+    language: text/javascript
+order: 8000
