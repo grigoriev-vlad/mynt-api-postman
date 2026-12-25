@@ -12,13 +12,13 @@ body:
     {
       "memberId": "{{memberID}}",
       "orderId": "1",
-      "reservationID": "1",
+      "reservationID": "12252026",
       "metadata": {
         "storeId": "10",
-        "storeName": "test-store-name-alb",
-        "testAdditionalField": "hello, I am additional field for ALB Online Start",
-        "businessDate": "2026-12-24",
-        "startTransactionTimestamp": "2026-12-24T12:39:16.870Z"
+        "storeName": "test-store-name-dll",
+        "testAdditionalField": "hello, I am additional field for DLL Online Start",
+        "businessDate": "2026-12-25",
+        "startTransactionTimestamp": "2026-12-25T12:39:16.870Z"
       }
     }
 auth:

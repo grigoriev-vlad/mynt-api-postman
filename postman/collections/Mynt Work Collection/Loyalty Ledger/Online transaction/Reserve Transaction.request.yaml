@@ -16,21 +16,21 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "2",
+      "orderId": "1",
       "reservationId": "",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "11",
-        "storeName": "test-store-name-alb",
-        "testAdditionalField": "hello, I am additional field for Online Reserve ALB",
-        "businessDate": "2026-12-24",
-        "startTransactionTimestamp": "2026-12-24T12:40:58.175Z"
+        "storeId": "10",
+        "storeName": "test-store-name-dll",
+        "testAdditionalField": "hello, I am additional field for Online Reserve DLL",
+        "businessDate": "2026-12-25",
+        "startTransactionTimestamp": "2026-12-25T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
           "code": "test-ledger",
-          "delta": -25
+          "delta": -50
         }
       ]
     }

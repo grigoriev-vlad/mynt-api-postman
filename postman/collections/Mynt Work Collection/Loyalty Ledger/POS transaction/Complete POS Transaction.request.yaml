@@ -19,8 +19,8 @@ body:
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "455343325636333334",
-        "storeName": "test-store-name-alb",
-        "testAdditionalField": "hello, I am additional field for POS Complete ALB",
+        "storeName": "test-store-name-dll",
+        "testAdditionalField": "hello, I am additional field for POS Complete DLL",
         "posId": "456",
         "cashierId": "789",
         "transactionId": "019",
@@ -32,8 +32,8 @@ body:
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "BURN_OFFER",
-          "delta": 800
+          "code": "test-ledger",
+          "delta": 8000
         }   
           ]
     }

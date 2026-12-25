@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/ledgers/campaignBP2-online/earning"
+url: "{{url-reward-exchange}}/v1/ledgers/PersonalOffers/earning"
 method: POST
 headers:
   - key: X-Tenant-Id
@@ -21,11 +21,11 @@ body:
 
     \  \"transactionType\": \"CUSTOMER_CARE_CORRECTION\",\r
 
-    \  \"amount\": 150,\r
+    \  \"amount\": 1,\r
 
-    \  \"effectiveAt\": \"2026-10-09T02:00:00.000+03:00\",\r
+    \  \"effectiveAt\": \"2026-12-25T02:00:00.000+03:00\",\r
 
-    \  \"expiresAt\": \"2026-11-10T00:00:00.000+03:00\",\r
+    \  \"expiresAt\": \"2026-12-30T00:00:00.000+03:00\",\r
 
     \    /*\"description\":    [\r
 
