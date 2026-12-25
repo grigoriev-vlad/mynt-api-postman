@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions/PERSONAL_OFFER"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions/BURN_OFFER"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

@@ -18,7 +18,7 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "12345",
+        "storeId": "455343325636333334",
         "storeName": "test-store-name-alb",
         "testAdditionalField": "hello, I am additional field for POS Complete ALB",
         "posId": "456",
@@ -26,14 +26,14 @@ body:
         "transactionId": "019",
         "reservationId": "3456",
         "orderId": "350",
-        "businessDate": "2026-12-24",
-        "startTransactionTimestamp": "2026-12-24T15:15:44.231Z"
+        "businessDate": "2026-12-25",
+        "startTransactionTimestamp": "2026-12-25T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "test-ledger",
-          "delta": 400
+          "code": "BURN_OFFER",
+          "delta": 800
         }   
           ]
     }

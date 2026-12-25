@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?ledgerIds=PointsLedger1203&orderId=3450&startTimestamp=&endTimestamp=&operationType=CREDIT&transactionType=points&page=0&size=100"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?page=2&ledgerIds=PersonalOffers&size=3"
 method: GET
 headers:
   - key: X-Tenant-Id
@@ -8,14 +8,33 @@ headers:
     value: "true"
     disabled: true
 queryParams:
-  ledgerIds: PointsLedger1203
-  orderId: "3450"
-  startTimestamp: ""
-  endTimestamp: ""
-  operationType: CREDIT
-  transactionType: points
-  page: "0"
-  size: "100"
+  - key: orderId
+    value: "3450"
+    disabled: true
+  - key: startTimestamp
+    value: ""
+    disabled: true
+  - key: endTimestamp
+    value: ""
+    disabled: true
+  - key: transactionType
+    value: points
+    disabled: true
+  - key: page
+    value: "2"
+  - key: ledgerIds
+    value: local-ledger
+    disabled: true
+  - key: operationType
+    value: DEBIT
+    disabled: true
+  - key: ledgerIds
+    value: PersonalOffers
+  - key: ledgerIds
+    value: test-ledger
+    disabled: true
+  - key: size
+    value: "3"
 auth:
   type: bearer
   credentials:

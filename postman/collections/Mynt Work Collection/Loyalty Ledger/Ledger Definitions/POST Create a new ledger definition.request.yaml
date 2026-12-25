@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \    \"ledgerId\": \"test-ledgerEUR\",\r
+    \    \"ledgerId\": \"PersonalOffers\",\r
 
-    \    \"ledgerName\": \"test-ledgerEUR\",\r
+    \    \"ledgerName\": \"PersonalOffers\",\r
 
-    \    \"ledgerType\": \"VALUE\",\r
+    \    \"ledgerType\": \"OFFER\",\r
 
-    \    \"assetCode\": \"EUR\",\r
+    \    \"assetCode\": null,\r
 
     \    \"startTimestamp\": \"2026-01-01T00:00:01.335Z\",\r
 
