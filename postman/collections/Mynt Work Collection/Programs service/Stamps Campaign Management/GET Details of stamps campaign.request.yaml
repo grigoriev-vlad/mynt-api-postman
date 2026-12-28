@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-programs}}/v1/stamps-campaigns/7"
+url: "{{url-programs}}/v1/stamps-campaigns/25"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

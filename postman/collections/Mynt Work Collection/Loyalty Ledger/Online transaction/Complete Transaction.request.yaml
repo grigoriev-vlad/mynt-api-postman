@@ -16,22 +16,22 @@ body:
   content: |-
     {
       "memberId": "{{memberID}}",
-      "orderId": "1",
+      "orderId": "3",
       "lockKey": "{{lockKey}}",
-      "reservationId": "6b2e9a2bbee99c6ca2184c25",
+      "reservationId": "",
       "metadata": {
         "storeId": "10",
-        "storeName": "test-store-name-dll",
-        "testAdditionalField": "hello, I am additional field for Online Complete transaction DLL",
-        "businessDate": "2026-12-25",
-        "startTransactionTimestamp": "2026-12-25T13:07:47.386Z"
+        "storeName": "test-store-name-ms",
+        "testAdditionalField": "hello, I am additional field for Online Complete transaction MS",
+        "businessDate": "2026-12-28",
+        "startTransactionTimestamp": "2026-12-28T13:07:47.386Z"
       },
       "ledgerUpdates":
       [
             {
           "type": "VALUE",
-          "code": "test-ledger",
-          "delta": -30
+          "code": "campaign-bloomreach2-online",
+          "delta": 250
         }
       ]
     }

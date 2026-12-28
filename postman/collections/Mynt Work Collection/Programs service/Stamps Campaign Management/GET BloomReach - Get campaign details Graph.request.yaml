@@ -1,45 +1,47 @@
 $kind: http-request
-url: https://www-qa1.maxi.rs/api/v1/
+url: https://www-uat.maxi.rs/api/v1/
 method: POST
 body:
   type: graphql
   content:
-    query: "query CmsStampsCampaign($campaignId: String!) {\r
+    query: "query ExampleQuery($campaignId: String!) {\r
 
       \  cmsStampsCampaign(campaignId: $campaignId) {\r
 
-      \    backgroundColor\r
+      \    campaign {\r
 
-      \    language\r
+      \      title\r
 
-      \    title\r
+      \      description\r
 
-      \    description\r
+      \      disclaimer\r
 
-      \    disclaimer\r
+      \      disclaimerPageUrl\r
 
-      \    disclaimerPageUrl\r
+      \      stampsPerRow\r
 
-      \    stampsPerRow\r
+      \      stampsPerRowMobile\r
 
-      \    stampsPerRowMobile\r
+      \      stampsPerCard\r
 
-      \    stampsPerCard\r
+      \      backgroundColor\r
 
-      \    stampImage\r
+      \      stampImage\r
 
-      \    placeholderImage\r
+      \      placeholderImage\r
 
-      \    campaignBannerImage\r
+      \      campaignBannerImage\r
 
-      \    campaignLogoImage\r
+      \      campaignLogoImage\r
+
+      \    }\r
 
       \  }\r
 
       }"
     variables: "{\r
 
-      \  \"campaignId\": \"demo-sr\"\r
+      \  \"campaignId\": \"test-graph2454 123 !@#$%^&((\"\r
 
       }"
 order: 9000

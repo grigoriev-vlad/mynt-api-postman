@@ -15,10 +15,10 @@ body:
       "reservationID": "12252026",
       "metadata": {
         "storeId": "10",
-        "storeName": "test-store-name-dll",
-        "testAdditionalField": "hello, I am additional field for DLL Online Start",
-        "businessDate": "2026-12-25",
-        "startTransactionTimestamp": "2026-12-25T12:39:16.870Z"
+        "storeName": "test-store-name-ms",
+        "testAdditionalField": "hello, I am additional field for MS Online Start",
+        "businessDate": "2026-12-28",
+        "startTransactionTimestamp": "2026-12-28T12:39:16.870Z"
       }
     }
 auth:

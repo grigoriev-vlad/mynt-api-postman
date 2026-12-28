@@ -2,15 +2,20 @@ $kind: http-request
 url: "{{url-programs}}/v1/members/current/stamps-campaigns/{{CampaignID}}/transfers/via-token/claim"
 method: POST
 headers:
-  accept: "*/*"
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  Content-Type: application/json
-  X-Use-Mock: "true"
+  - key: accept
+    value: "*/*"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+  - key: Content-Type
+    value: application/json
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: |-
     {
-      "token": "test"
+      "token": "2ba2fe7221468bb547ad4834e386fe4d77984c6bec679957d168ced2e502021c"
     }
 auth:
   type: bearer

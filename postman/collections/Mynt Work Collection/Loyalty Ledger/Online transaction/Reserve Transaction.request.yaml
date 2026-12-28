@@ -21,10 +21,10 @@ body:
       "lockKey": "{{lockKey}}",
       "metadata": {
         "storeId": "10",
-        "storeName": "test-store-name-dll",
-        "testAdditionalField": "hello, I am additional field for Online Reserve DLL",
-        "businessDate": "2026-12-25",
-        "startTransactionTimestamp": "2026-12-25T12:40:58.175Z"
+        "storeName": "test-store-name-ms",
+        "testAdditionalField": "hello, I am additional field for Online Reserve MS",
+        "businessDate": "2026-12-28",
+        "startTransactionTimestamp": "2026-12-28T12:40:58.175Z"
       },
       "ledgerUpdates": [
         {

@@ -21,19 +21,19 @@ body:
 
     \  \"transactionType\": \"CUSTOMER_CARE_CORRECTION\",\r
 
-    \  \"offerId\": \"10262026\",\r
+    \  \"offerId\": \"1009\",\r
 
-    \  \"amount\": 3,\r
+    \  \"amount\": 4,\r
 
     \  \"description\": [\r
 
-    \    /*{\r
+    \    {\r
 
     \      \"language\": \"en\",\r
 
     \      \"text\": \"20 points were exchanged for 2 ${PROMOTION_NAME}\"\r
 
-    \    }*/\r
+    \    }\r
 
     \  ]\r
 

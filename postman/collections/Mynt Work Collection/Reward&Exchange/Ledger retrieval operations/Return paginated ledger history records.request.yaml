@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?page=2&ledgerIds=PersonalOffers&size=3"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/history?page=0&ledgerIds=campaign-bloomreach2-online&size=3"
 method: GET
 headers:
   - key: X-Tenant-Id
@@ -21,15 +21,15 @@ queryParams:
     value: points
     disabled: true
   - key: page
-    value: "2"
+    value: "0"
   - key: ledgerIds
-    value: local-ledger
-    disabled: true
+    value: campaign-bloomreach2-online
   - key: operationType
     value: DEBIT
     disabled: true
   - key: ledgerIds
     value: PersonalOffers
+    disabled: true
   - key: ledgerIds
     value: test-ledger
     disabled: true
