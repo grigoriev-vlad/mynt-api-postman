@@ -18,7 +18,7 @@ body:
       "cardNumber": "{{cardID}}",
       "lockKey": "{{lockKey}}",
       "metadata": {
-        "storeId": "45534332225636333334",
+        "storeId": "4553433373334",
         "storeName": "test-store-name-dll",
         "testAdditionalField": "hello, I am additional field for POS Complete DLL",
         "posId": "456",
@@ -26,15 +26,15 @@ body:
         "transactionId": "019",
         "reservationId": "3456",
         "orderId": "350",
-        "businessDate": "2026-12-28",
-        "startTransactionTimestamp": "2026-12-28T15:15:44.231Z"
+        "businessDate": "2026-12-30",
+        "startTransactionTimestamp": "2026-12-30T15:15:44.231Z"
       },
       "ledgerUpdates": [
         {
           "type": "VALUE",
-          "code": "test-ledger",
-          "delta": 1000
-        }   
+          "code": "campaign-no-asOf-online",
+          "delta": 580
+        }    
           ]
     }
 auth:

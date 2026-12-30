@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/PersonalOffers/free-offers"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/campaign-no-asOf/free-offers"
 method: POST
 headers:
   - key: X-Tenant-Id
@@ -19,11 +19,11 @@ body:
 
     \    {\r
 
-    \      \"offerId\": \"1009\",\r
+    \      \"offerId\": \"1002\",\r
 
     \      \"offerAmount\": 10,\r
 
-    \      \"effectiveAt\": \"2026-12-28T00:00:00.000+03:00\",\r
+    \      \"effectiveAt\": \"2026-12-30T00:00:00.000+03:00\",\r
 
     \      \"expiresAt\": \"2026-12-31T00:00:00.000+03:00\"\r
 

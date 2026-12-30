@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{url-ledger-proxy}}/v1/ledger-definitions/milka-campaign-offers-ledger-id"
+url: "{{url-ledger-proxy}}/v1/ledger-definitions/campaign-no-asOf"
 method: GET
 headers:
   X-Tenant-Id: "{{X-Tenant-Id}}"

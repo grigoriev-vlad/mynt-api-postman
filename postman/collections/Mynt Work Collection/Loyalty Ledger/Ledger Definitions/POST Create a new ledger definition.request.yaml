@@ -7,13 +7,13 @@ body:
   type: json
   content: "{\r
 
-    \    \"ledgerId\": \"PersonalOffers\",\r
+    \    \"ledgerId\": \"campaign-member\",\r
 
-    \    \"ledgerName\": \"PersonalOffers\",\r
+    \    \"ledgerName\": \"campaign-member\",\r
 
-    \    \"ledgerType\": \"OFFER\",\r
+    \    \"ledgerType\": \"VALUE\",\r
 
-    \    \"assetCode\": null,\r
+    \    \"assetCode\": \"STAMP\",\r
 
     \    \"startTimestamp\": \"2026-01-01T00:00:01.335Z\",\r
 

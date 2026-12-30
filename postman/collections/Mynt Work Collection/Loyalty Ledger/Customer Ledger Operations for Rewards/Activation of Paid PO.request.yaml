@@ -1,16 +1,19 @@
 $kind: http-request
-url: "{{url-reward-exchange}}/v1/members/current/ledgers/BURN_OFFER/paid-offers"
+url: "{{url-reward-exchange}}/v1/members/current/ledgers/campaign-no-asOf/paid-offers"
 method: POST
 headers:
-  X-Tenant-Id: "{{X-Tenant-Id}}"
-  X-Use-Mock: "true"
+  - key: X-Tenant-Id
+    value: "{{X-Tenant-Id}}"
+  - key: X-Use-Mock
+    value: "true"
+    disabled: true
 body:
   type: json
   content: "{\r
 
     \  \"channel\": \"WEB\",\r
 
-    \  \"transactionType\": \"BURN_OFFER_ACTIVATION\",\r
+    \  \"transactionType\": \"DS_OFFER_ACTIVATION\",\r
 
     \  \"exchangeType\": \"ACTIVATION\",\r
 
@@ -18,11 +21,11 @@ body:
 
     \  \"offerAmount\": 1,\r
 
-    \  \"effectiveAt\": \"2026-12-17T00:00:00.000+03:00\",\r
+    \  \"effectiveAt\": \"2026-12-30T00:00:00.000+03:00\",\r
 
-    \  \"expiresAt\": \"2026-12-25T00:00:00.000+03:00\",\r
+    \  \"expiresAt\": \"2026-12-30T00:00:00.000+03:00\",\r
 
-    \  \"balanceLedgerId\": \"BURN_OFFER\",\r
+    \  \"balanceLedgerId\": \"campaign-no-asOf-online\",\r
 
     \  \"balanceAmount\": 50,\r
 
@@ -32,7 +35,7 @@ body:
 
     \      \"language\": \"en\",\r
 
-    \      \"text\": \"20 points were exchanged for 2 Promotion_name\"\r
+    \      \"text\": \"DS offer activation\"\r
 
     \    }\r
 
